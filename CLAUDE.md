@@ -23,7 +23,7 @@ Exit code 0 = merge allowed, 1 = blocked; the reason is printed. `REPO_ROOT` def
 
 | Directory | GitHub repo | Content |
 |---|---|---|
-| `Concept/` | Swiss-DePa/Concept | The core concept (`README.md`): what Swiss DePa is, current build-up phase (Landing Area, Working Groups), liquid democracy (diagrams in `images/`), reputation system, split rules, DAO vs. Verein/demonstration. `Kategorien.md`: criteria catalogue (Level 1 = Kriterium, Level 2 = Sub-Kriterium) for voting, identity, roles, representatives, initiatives. `Roadmap.md`: phases 0–5 with times relative to start (T0, "T+3 Monate"), deliberately no calendar dates. `KI-Sekretariat.md`: role and limits of the DAO's AI agent. Also holds this `CLAUDE.md`. |
+| `Concept/` | Swiss-DePa/Concept | The core concept (`README.md`): what Swiss DePa is, current build-up phase (Landing Area, Working Groups), liquid democracy (diagrams in `images/`), reputation system, split rules, DAO vs. Verein/demonstration. `Kategorien.md`: criteria catalogue (Level 1 = Kriterium, Level 2 = Sub-Kriterium) for voting, identity, roles, representatives, initiatives. `Roadmap.md`: phases 0–5 with times relative to start (T0, "T+3 Monate"), deliberately no calendar dates. `KI-Sekretariat.md`: role and limits of the DAO's AI agent. `Partei.md`: Swiss DePa as a political party (organs, Statuten points, legal limits in CH, four roadmap variants A–D, Mermaid diagrams rendered by GitHub). Also holds this `CLAUDE.md`. |
 | `DAOmanagement/` | petter1/DAOmanagement | How the DAO is run: constitution, task/goal tracking (via GitHub), member onboarding (Discord intro + Soonaverse join request → Soonaverse role), proposal voting options (now: multi-option with Stichfrage), TangleHub for decentralized data storage, community token / NFT ideas. |
 | `Identity-Verification/` | Swiss-DePa/Identity-Verification | Placeholders for IOTA DID integration and a tag system. |
 | `Puplic-Relation/` | Swiss-DePa/Puplic-Relation | Website requirements (domain, content, links) and social-media responsibilities. All stubs. |
@@ -31,7 +31,7 @@ Exit code 0 = merge allowed, 1 = blocked; the reason is printed. `REPO_ROOT` def
 | `dao/` | Swiss-DePa/dao | The living DAO: `verfassung/Verfassung.md` (draft constitution, open values marked **[offen]**), `SEKRETARIAT.md` (operating instructions for the KI-Sekretariat, addressed to the agent, not to you), `abstimmungen/` (vote results `pr-<n>.json` written by the voting app), issue/PR templates, and the workflow «Abstimmung prüfen» which runs `scripts/pruefe_abstimmung.py` from the base branch via `pull_request_target` (so a PR cannot weaken its own check; only the JSON data comes from the PR). Merge is allowed if the constitution does not yet exist on the base branch (founding), the PR has label `aufbauphase` (Verfassung Art. 10), or `abstimmungen/pr-<n>.json` says `"ergebnis": "angenommen"`. Changing the check rules means changing the constitution and `abstimmungen/README.md` together. |
 | `IOTAstammtischSchweiz.github.io/` | IOTAstammtischSchweiz/IOTAstammtischSchweiz.github.io | GitHub Pages site of the IOTA Stammtisch Schweiz: a single `index.html` with AddEvent calendar links. Not part of the party concept. |
 
-`Swiss-DePa/party` (only a title README) exists on GitHub but is not cloned into these sessions.
+`Swiss-DePa/party` holds only a title README; it is cloned in some sessions. The party concept lives in `Concept/Partei.md`.
 
 ## Conventions
 
