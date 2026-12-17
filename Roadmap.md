@@ -34,6 +34,8 @@ Arbeitet die [Kategorien](Kategorien.md) aus.
 - **Identitätsvalidierung**: Tag System, wer darf was voten, wo schreiben, was lesen
 - **Anerkennungs-System**: Reputation, Trial Phase, Vertrauen als Grundsatz
 - **Constitution** (Entwurf) und Regeln zur Spaltung bzw. Dachorganisation
+- **Grundwerte** der Partei zur Abstimmung bringen und [Statuten-Entwurf](Statuten-Entwurf.md) bereinigen (siehe [Partei](Partei.md))
+- **Erste Vernehmlassungsantwort** als gemeinsamer Testlauf: Swiss DePa wirkt, bevor sie kandidiert (Variante A in [Partei](Partei.md))
 - **DAO-Infrastruktur** (entschieden, siehe [KI-Sekretariat](KI-Sekretariat.md)): GitHub-Repository [Swiss-DePa/dao](https://github.com/Swiss-DePa/dao) für Regeln und Proposals, eigene Voting-App für Abstimmungen und Identität
   - Verfassungsentwurf im dao-Repo fertigstellen (offene Werte festlegen)
   - Voting-App spezifizieren: Liquid Democracy, Multi-Option mit Stichfrage, Identitätsprüfung, signierte Ergebnisse
@@ -51,13 +53,13 @@ Arbeitet die [Kategorien](Kategorien.md) aus.
 
 - **Übergang zur DAO**: Voting-App in Betrieb, erste Abstimmung nimmt die Verfassung an; damit endet die Aufbauphase (Verfassung Art. 10)
 - **Rollen und Aufgaben** dezentralisieren; Leads der Aufbauphase durch gewählte Rollen ablösen
-- **Verein gründen** als Rechtsträger (Statuten, Gründungsversammlung); die DAO regelt die internen Entscheide
+- **Verein gründen** als Rechtsträger nach dem [Statuten-Entwurf](Statuten-Entwurf.md) (Urabstimmung über die Voting-App, Vorstand nur ausführend); die DAO regelt die internen Entscheide
 - **Finanzierung** klären: Community Token, NFT oder andere Modelle
 - **Identität**: über die Voting-App; IOTA DID als mögliche Technik evaluieren (siehe [Identity-Verification](https://github.com/Swiss-DePa/Identity-Verification))
 
 ## Phase 4 – Politische Wirkung (T+12 bis T+24 Monate)
 
-- **Repräsentanten**: Ratskandidaten bestimmen, Namen auf Liste
+- **Repräsentanten**: Ratskandidaten per DAO bestimmen, Selbstverpflichtung unterschreiben lassen, zuerst eine Liste für ein Gemeindeparlament (siehe [Partei](Partei.md), Varianten A und B)
 - **Initiativen / Referenden**: Initiierung, Gründung, Finanzierung
 - **Dachorganisation**, falls sich Gruppen abspalten
 - **GitHub ablösen** durch einen dezentralen bzw. selbst gehosteten Git-Server; KI-Sekretariat auf eigener Infrastruktur

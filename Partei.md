@@ -8,12 +8,37 @@ Dieses Dokument beschreibt, wie Swiss DePa als politische Partei in der Schweiz 
 
 Swiss DePa ist eine **Partei ohne festes Programm und ohne Vorstand mit Befehlsgewalt**. Die Mitglieder legen ihre Positionen per Liquid Democracy fest (Multi-Option mit Stichfrage, siehe [Verfassung](https://github.com/Swiss-DePa/dao/blob/main/verfassung/Verfassung.md) Art. 6) und erarbeiten fertige Lösungsvorschläge. Die Partei bringt diese Vorschläge in die Politik: über Vernehmlassungen, Petitionen, Initiativen und eigene Gewählte.
 
-Damit die Partei wählbar ist, braucht sie trotzdem einige **Grundwerte**, die nicht bei jeder Abstimmung neu verhandelt werden. Vorschlag (zur Abstimmung):
+### Leitbild
 
-- Transparenz: Entscheide, Abstimmungsergebnisse und Finanzen sind öffentlich.
-- Mitbestimmung: Jedes Mitglied kann selbst abstimmen oder pro Thema delegieren.
-- Datenschutz und digitale Souveränität: keine zentrale Stelle mit Kontrolle über Identität oder Stimmen.
-- Lösungen statt Protest: Swiss DePa bringt Vorschläge, nicht nur Ablehnung.
+> Swiss DePa gibt allen, die mitdenken wollen, eine Stimme in der Politik – nicht nur alle vier Jahre an der Urne, sondern bei jedem Geschäft, das sie betrifft. Wer sich auskennt, stimmt selbst ab; wer jemandem mehr vertraut, delegiert seine Stimme für dieses Thema. Was die Mitglieder gemeinsam beschliessen, bringt Swiss DePa als ausgearbeiteten Vorschlag in die Politik ein.
+
+### Wofür Swiss DePa steht
+
+Die Schweiz kennt mit Initiative und Referendum bereits viel direkte Demokratie. Zwischen den Abstimmungssonntagen entscheiden aber Parlamente, Verwaltungen und Parteigremien, und dort reden die meisten Menschen nicht mit. Wer sich einbringen will, muss einer Partei beitreten, an Versammlungen gehen und sich durch Gremien hocharbeiten. Swiss DePa senkt diese Hürde:
+
+- **Mitreden ohne Ochsentour.** Jedes Mitglied kann jederzeit ein Anliegen einbringen und über jeden Vorschlag abstimmen, ohne Sitzungen und ohne Hierarchie.
+- **Fachwissen statt Parteibuch.** Über die Delegation pro Themenbereich bekommt Gewicht, wer sich in einem Thema auskennt und das Vertrauen der anderen geniesst, nicht wer am längsten dabei ist.
+- **Vorschläge statt Parolen.** Swiss DePa lehnt nicht einfach ab, sondern legt Alternativen vor. Die Abstimmungslogik sorgt dafür, dass auch ein Nein einen nächsten Schritt hat (Überarbeitung oder bewusste Sperrfrist).
+- **Alles öffentlich.** Jede Regel, jede Abstimmung und jeder Franken sind nachvollziehbar. Wer wissen will, warum Swiss DePa eine Position vertritt, findet den ganzen Weg dorthin im Repository.
+
+### Was Swiss DePa nicht ist
+
+- **Keine Ein-Themen-Partei.** Swiss DePa nimmt zu allem Stellung, worüber die Mitglieder abstimmen wollen. Ob sie dabei eher links oder rechts landet, entscheiden die Mitglieder, nicht ein Programm.
+- **Keine Technik-Partei.** Blockchain, DAO und KI-Sekretariat sind Werkzeuge. Wer mitmacht, muss davon nichts verstehen; abstimmen soll so einfach sein wie eine E-Banking-Zahlung.
+- **Kein Ersatz für die Volksrechte.** Swiss DePa ergänzt Initiative und Referendum und nutzt sie, statt sie zu umgehen.
+- **Keine Protestbewegung.** Ziel ist Mitarbeit in den Institutionen, nicht Fundamentalopposition.
+
+### Grundwerte
+
+Damit die Partei wählbar und berechenbar ist, braucht sie einige **Grundwerte**, die nicht bei jeder Abstimmung neu verhandelt werden. Sie lassen sich nur mit erhöhtem Mehr ändern (Verfassung Art. 9). Vorschlag zur ersten Abstimmung:
+
+1. **Transparenz:** Entscheide, Abstimmungsergebnisse und Finanzen sind öffentlich. Spenden werden ab dem ersten Franken offengelegt.
+2. **Mitbestimmung:** Jedes Mitglied hat eine Stimme und kann sie pro Themenbereich selbst abgeben oder delegieren. Delegationen sind jederzeit widerrufbar.
+3. **Datenschutz und digitale Souveränität:** Keine zentrale Stelle kontrolliert Identität oder Stimmen. Wie jemand abstimmt, bleibt geheim; nur Delegierte stimmen offen.
+4. **Lösungen statt Protest:** Swiss DePa bringt Vorschläge, nicht nur Ablehnung.
+5. **Rechtsstaat und Grundrechte:** Kein Beschluss der DAO darf die Grundrechte der Bundesverfassung verletzen. Ein Proposal, das dies tut, kommt nicht zur Abstimmung.
+
+Der fünfte Grundwert schützt vor einer Übernahme der Partei durch eine organisierte Gruppe, die über die DAO extreme Positionen durchsetzen will.
 
 ## Organe
 
@@ -59,6 +84,8 @@ flowchart TB
 4. Vorstandsmitglieder werden per DAO-Abstimmung gewählt, mit kurzer Amtsdauer (Trial Phase) und jederzeit abwählbar.
 5. Finanzen und Spenden sind öffentlich, auch unter den gesetzlichen Schwellen.
 
+Ausformuliert im [Statuten-Entwurf](Statuten-Entwurf.md).
+
 ## Vom Anliegen zur politischen Wirkung
 
 ```mermaid
@@ -95,6 +122,48 @@ flowchart LR
     G -- "ja" --> E
     G -- "nein" --> H["Vermerk; bei Wiederholung<br/>kein Listenplatz bei der nächsten Wahl"]
 ```
+
+## Kandidieren für Swiss DePa
+
+### Wer kandidieren kann
+
+Kandidieren kann jedes Mitglied, das am Wahlort wählbar ist. Die Liste stellt die DAO auf: Wer kandidieren will, meldet sich mit einem kurzen Profil als Proposal. Über Listenplätze wird als Typ-2-Abstimmung entschieden (konkurrierende Vorschläge). Kandidierende sollen sich in mindestens einem Themenbereich als Delegierte bewährt haben, damit man ihr Abstimmungsverhalten schon kennt.
+
+### Selbstverpflichtung
+
+Weil die DAO Gewählte rechtlich nicht binden kann, unterschreiben alle Kandidierenden vor der Wahl diese Erklärung. Sie wird im Repository veröffentlicht.
+
+> **Selbstverpflichtung für Kandidierende von Swiss DePa**
+>
+> Ich kandidiere für Swiss DePa für das Amt ____________. Werde ich gewählt, verpflichte ich mich:
+>
+> 1. bei Geschäften, zu denen ein Ergebnis der DAO vorliegt, nach diesem Ergebnis zu stimmen;
+> 2. bei Geschäften ohne DAO-Ergebnis nach den Grundwerten von Swiss DePa zu entscheiden und meine Stimme im Repository offenzulegen;
+> 3. jede Abweichung von einem DAO-Ergebnis innert sieben Tagen öffentlich zu begründen und mich einer Abstimmung über diese Begründung zu stellen;
+> 4. wichtige Geschäfte so früh in die DAO einzubringen, dass rechtzeitig abgestimmt werden kann;
+> 5. Spenden und Mandate, die mein Amt betreffen, offenzulegen.
+>
+> Mir ist bewusst, dass ich rechtlich frei bleibe (Instruktionsverbot) und dass Swiss DePa mich bei wiederholten, nicht akzeptierten Abweichungen nicht mehr aufstellt.
+
+## Finanzen
+
+Swiss DePa braucht wenig Geld für den Betrieb (Voting-App, Server, Domain) und mehr für Wahlkämpfe und Unterschriftensammlungen. Vorgesehen sind:
+
+- **Mitgliederbeiträge:** freiwillig oder sehr tief, damit niemand aus finanziellen Gründen ausgeschlossen ist. Die Höhe legt die DAO fest.
+- **Spenden:** ab dem ersten Franken mit Name veröffentlicht; anonyme Spenden werden abgelehnt.
+- **Mandatsabgaben:** Gewählte geben einen Teil ihrer Entschädigung ab; die Höhe legt die DAO fest.
+- **Budget per Abstimmung:** Jede Ausgabe über einer festen Schwelle braucht ein angenommenes Proposal. Die Buchhaltung ist öffentlich.
+
+Ein Community Token oder NFT ([DAOmanagement](https://github.com/petter1/DAOmanagement)) ist bewusst nicht vorgesehen: Er würde den Eindruck erwecken, Stimmen liessen sich kaufen, und wirft rechtliche Fragen auf.
+
+## Auftritt
+
+Swiss DePa tritt mit dem auf, was sie unterscheidet: dem offenen Weg zu jedem Entscheid.
+
+- **Jede Position mit Ergebnis.** Jede Medienmitteilung und jede Vernehmlassungsantwort nennt das Abstimmungsergebnis (Beteiligung, Stimmen pro Option) und verlinkt den Pull Request.
+- **Kanäle:** Website mit den aktuellen Abstimmungen, Discord als Einstieg, Social Media für Ergebnisse (siehe [Puplic-Relation](https://github.com/Swiss-DePa/Puplic-Relation)).
+- **Sprache:** Deutsch zuerst; Französisch und Italienisch, sobald Mitglieder aus diesen Landesteilen mitarbeiten. Das KI-Sekretariat kann Proposals übersetzen.
+- **Gesichter:** Wer Swiss DePa gegen aussen vertritt, wird per DAO bestimmt, wie die Kandidierenden.
 
 ## Mitgliedschaft und Identität
 
@@ -247,7 +316,8 @@ Die Varianten schliessen sich nicht aus: A lässt sich jederzeit mit B (sobald e
 
 ## Offene Fragen
 
-- Welche Grundwerte gelten fest, und wie werden sie geändert (erhöhtes Mehr nach Verfassung Art. 9)?
+- Bestätigen die Mitglieder die fünf Grundwerte, und wie hoch ist das erhöhte Mehr für ihre Änderung (Verfassung Art. 9)?
+- Wie hoch sind Mitgliederbeitrag, Mandatsabgabe und die Ausgabenschwelle für ein Budget-Proposal?
 - Haben Mitglieder ohne Schweizer Stimmrecht ein Stimmrecht in der DAO (Verfassung Art. 4)?
 - Wie lange darf eine DAO-Abstimmung zu einem Parlamentsgeschäft dauern, damit das Ergebnis rechtzeitig vorliegt?
 - Wer haftet im Vorstand, und wie wird das Risiko abgefedert (Versicherung, Rotation)?
