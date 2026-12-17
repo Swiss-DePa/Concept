@@ -1,0 +1,256 @@
+# Swiss DePa als Partei
+
+Dieses Dokument beschreibt, wie Swiss DePa als politische Partei in der Schweiz funktionieren kann: welche Organe es gibt, wie ein Entscheid in die Politik gelangt, wo das Schweizer Recht Grenzen setzt und welche Wege zur ersten Wirkung möglich sind. Die Technik (Voting-App, Subnet Governance Network) ist hier nur Mittel zum Zweck.
+
+> **Hinweis:** Die rechtlichen Angaben sind eine erste Einschätzung und vor der Vereinsgründung bzw. einer Kandidatur zu prüfen.
+
+## Kern der Idee
+
+Swiss DePa ist eine **Partei ohne festes Programm und ohne Vorstand mit Befehlsgewalt**. Die Mitglieder legen ihre Positionen per Liquid Democracy fest (Multi-Option mit Stichfrage, siehe [Verfassung](https://github.com/Swiss-DePa/dao/blob/main/verfassung/Verfassung.md) Art. 6) und erarbeiten fertige Lösungsvorschläge. Die Partei bringt diese Vorschläge in die Politik: über Vernehmlassungen, Petitionen, Initiativen und eigene Gewählte.
+
+Damit die Partei wählbar ist, braucht sie trotzdem einige **Grundwerte**, die nicht bei jeder Abstimmung neu verhandelt werden. Vorschlag (zur Abstimmung):
+
+- Transparenz: Entscheide, Abstimmungsergebnisse und Finanzen sind öffentlich.
+- Mitbestimmung: Jedes Mitglied kann selbst abstimmen oder pro Thema delegieren.
+- Datenschutz und digitale Souveränität: keine zentrale Stelle mit Kontrolle über Identität oder Stimmen.
+- Lösungen statt Protest: Swiss DePa bringt Vorschläge, nicht nur Ablehnung.
+
+## Organe
+
+Die DAO entscheidet, der Verein führt aus. Der Vorstand ist nötig, weil das Vereinsrecht ihn verlangt (ZGB Art. 69), hat aber laut Statuten keinen eigenen Entscheidungsspielraum.
+
+```mermaid
+flowchart TB
+    M["Mitglieder<br/>(identifiziert über die Voting-App)"]
+    D["Delegierte<br/>pro Themenbereich"]
+    DAO["DAO<br/>Repository Swiss-DePa/dao<br/>Verfassung, Proposals, Ergebnisse"]
+    S["KI-Sekretariat<br/>ohne Stimme"]
+    V["Verein Swiss DePa<br/>rechtliche Hülle"]
+    VS["Vorstand<br/>führt nur aus"]
+    G["Gewählte<br/>Gemeinde, Kanton, Bund"]
+    P["Politik<br/>Parlamente, Vernehmlassungen,<br/>Initiativen, Referenden"]
+
+    M -- "stimmen selbst ab" --> DAO
+    M -- "delegieren pro Thema" --> D
+    D -- "stimmen mit delegierten Stimmen" --> DAO
+    S -. "prüft Anliegen, erstellt Proposals" .-> DAO
+    DAO -- "Beschlüsse sind verbindlich für" --> VS
+    VS --- V
+    V -- "Listen, Unterschriften, Konto,<br/>Vernehmlassungsantworten" --> P
+    DAO -. "Empfehlung, rechtlich nicht bindend" .-> G
+    G --> P
+    V -- "stellt Kandidierende auf" --> G
+```
+
+| Organ | Aufgabe | Grenze |
+|---|---|---|
+| Mitglieder | Abstimmen oder delegieren, Anliegen und Proposals einreichen | Eine Person, eine Stimme (Voting-App) |
+| Delegierte | Stimmen pro Themenbereich bündeln | Delegation jederzeit widerrufbar |
+| DAO | Alle internen Entscheide | Nur was angenommen ist, wird umgesetzt (Verfassung Art. 7) |
+| KI-Sekretariat | Regeln anwenden, Proposals vorbereiten | Keine Stimme, keine eigene Auslegung |
+| Vorstand | Konto, Unterschriften, Anmeldungen, Vertretung gegen aussen | Setzt nur DAO-Beschlüsse um; haftet nach Vereinsrecht |
+| Gewählte | Politik in Parlamenten | Rechtlich frei (Instruktionsverbot, BV Art. 161) |
+
+### Eckpunkte für die Statuten
+
+1. Oberstes Organ ist die **Urabstimmung über die Voting-App**; die Vereinsversammlung findet nur statt, wo das Gesetz sie zwingend verlangt.
+2. Der Vorstand ist an die Beschlüsse der DAO gebunden und hat keine eigenen Sachkompetenzen.
+3. Mitglied des Vereins ist, wer Mitglied der DAO ist (Verfassung Art. 4); ein Register führt nur die Voting-App.
+4. Vorstandsmitglieder werden per DAO-Abstimmung gewählt, mit kurzer Amtsdauer (Trial Phase) und jederzeit abwählbar.
+5. Finanzen und Spenden sind öffentlich, auch unter den gesetzlichen Schwellen.
+
+## Vom Anliegen zur politischen Wirkung
+
+```mermaid
+flowchart TD
+    A["Anliegen eines Mitglieds<br/>(Issue)"] --> B{"Bereits geregelt?"}
+    B -- "ja" --> B1["Sekretariat antwortet<br/>mit Verweis auf die Regel"]
+    B -- "nein" --> C["Proposal<br/>(Pull Request)"]
+    C --> D{"Unterschriftenschwelle<br/>erreicht?"}
+    D -- "nein" --> D1["Proposal verfällt"]
+    D -- "ja" --> E["Abstimmung in der Voting-App"]
+    E --> F{"Ergebnis"}
+    F -- "Ja (absolute Mehrheit)" --> G["Angenommen"]
+    F -- "Ja + Überarbeitung gewinnt" --> H["Überarbeitungsauftrag"] --> C
+    F -- "Status quo gewinnt" --> I["Thema gesperrt"]
+    G --> J{"Art des Beschlusses"}
+    J -- "intern" --> K["Merge: Regel gilt"]
+    J -- "Position" --> L["Vernehmlassungsantwort,<br/>Medienmitteilung, Petition"]
+    J -- "Vorstoss" --> M["Gewählte reichen<br/>Motion, Postulat, Anfrage ein"]
+    J -- "Volksrecht" --> N["Initiative oder Referendum<br/>über den Verein"]
+```
+
+## Gewählte und Abweichungen
+
+Gewählte stimmen ohne Weisungen (BV Art. 161; in den Kantonen meist gleich). Die DAO kann sie also nicht zwingen, sondern nur verpflichten, offen zu sein. Vorschlag: Wer kandidiert, unterschreibt eine **Selbstverpflichtung**, nach den DAO-Ergebnissen zu stimmen und Abweichungen öffentlich zu begründen.
+
+```mermaid
+flowchart LR
+    A["Geschäft im Parlament"] --> B{"Gibt es ein<br/>DAO-Ergebnis?"}
+    B -- "nein" --> C["Gewählte entscheiden selbst<br/>und legen offen, wie"]
+    B -- "ja" --> D{"Stimmen Gewählte<br/>gleich?"}
+    D -- "ja" --> E["Wird im Repository vermerkt"]
+    D -- "nein" --> F["Begründung innert Frist<br/>im Repository"]
+    F --> G{"DAO-Abstimmung:<br/>Begründung akzeptiert?"}
+    G -- "ja" --> E
+    G -- "nein" --> H["Vermerk; bei Wiederholung<br/>kein Listenplatz bei der nächsten Wahl"]
+```
+
+## Mitgliedschaft und Identität
+
+Für «eine Person, eine Stimme» bietet sich die **staatliche e-ID** an (vom Volk im September 2025 angenommen, Einführung geplant 2026). Die Voting-App prüft damit nur die nötigen Eigenschaften (einmalig, in der Schweiz stimmberechtigt oder nicht), ohne den Namen in der DAO zu zeigen. IOTA DID bleibt eine Option für später (siehe [Identity-Verification](https://github.com/Swiss-DePa/Identity-Verification)).
+
+```mermaid
+flowchart LR
+    A["Interessierte"] --> B["Discord<br/>Landing Area"]
+    B --> C["Voting-App:<br/>Nachweis mit e-ID"]
+    C --> D{"In der Schweiz<br/>stimmberechtigt?"}
+    D -- "ja" --> E["Mitglied<br/>volles Stimmrecht"]
+    D -- "nein" --> F["Mitglied<br/>Stimmrecht nach Verfassung Art. 4 (offen)"]
+    E --> G["Abstimmen, delegieren,<br/>kandidieren"]
+    F --> H["Abstimmen und delegieren<br/>(je nach Regel)"]
+```
+
+## Mögliche Roadmaps
+
+Alle Zeitangaben sind relativ zum Start (T0), wie in der [Roadmap](Roadmap.md). Die echten Wahltermine (Gemeinde, Kanton, Bund) bestimmen, wann eine Kandidatur möglich ist; die Varianten müssen beim Start daran ausgerichtet werden.
+
+### Übersicht der Varianten
+
+```mermaid
+flowchart LR
+    S(["T0: Start"]) --> A["A: Wirkung zuerst"]
+    S --> B["B: Gemeinde-Labor"]
+    S --> C["C: Initiativ-Bewegung"]
+    S --> D["D: Plattform für Gewählte<br/>anderer Parteien"]
+    A --> Z(["Ziel: Swiss DePa wirkt<br/>als DAO in der Politik"])
+    B --> Z
+    C --> Z
+    D --> Z
+```
+
+| | A: Wirkung zuerst | B: Gemeinde-Labor | C: Initiativ-Bewegung | D: Plattform |
+|---|---|---|---|---|
+| Idee | Ohne Sitze wirken, dann schrittweise kandidieren | Eine Gemeinde als Testfeld, dort kandidieren | Über Volksrechte wirken, keine Kandidaturen | Bestehende Gewählte binden sich an DAO-Ergebnisse |
+| Erste Wirkung | T+3 Monate (Vernehmlassung) | Gemeindewahl (je nach Termin) | Erste Unterschriftensammlung | Erste Selbstverpflichtung |
+| Verein nötig ab | T+6 Monate | sofort | sofort (Finanzen, Kampagne) | später |
+| Mitglieder nötig | wenige, wachsend | 20–50 in einer Gemeinde | tausende für Unterschriften | wenige, aber gute Kontakte |
+| Risiko | wirkt lange unsichtbar | lokal begrenzt | hoher Aufwand, Scheitern sichtbar | Gewählte springen ab |
+| Passt zu | wenig Leute, viel Zeit | lokal verankerte Gruppe | starkes Einzelthema | gute Kontakte in die Politik |
+
+### Variante A: Wirkung zuerst (empfohlen)
+
+Swiss DePa zeigt ihren Nutzen, bevor sie kandidiert: mit gemeinsam erarbeiteten Antworten auf Vernehmlassungen und Vorschlägen an bestehende Parlamentsmitglieder. Dafür braucht es weder Verein noch Wahlerfolg.
+
+```mermaid
+timeline
+    title Variante A: Wirkung zuerst
+    section Ohne Verein
+        T0 bis T+3 : Abstimmungen im dao-Repo (Label aufbauphase) : Grundwerte festlegen : Erste Vernehmlassung beantworten
+        T+3 bis T+6 : Voting-App Testbetrieb mit e-ID : Vernehmlassungen beantworten : Petitionen
+    section Mit Verein
+        T+6 bis T+12 : Verein gründen (Statuten nach diesem Dokument) : Verfassung per Voting-App annehmen : Ende der Aufbauphase
+        T+12 bis T+24 : Liste für ein Gemeindeparlament : Selbstverpflichtung der Kandidierenden
+        T+24 bis T+48 : Kantonsratsliste : Vorstösse über eigene Gewählte
+        ab T+48 : Nationalratsliste : Eintrag ins Parteiregister anstreben
+```
+
+### Variante B: Gemeinde-Labor
+
+Eine Gruppe in einer Gemeinde mit Parlament gründet sofort den Verein und richtet alles auf die nächste Gemeindewahl aus. Dort wird das Modell im Kleinen erprobt; andere Gemeinden können es später übernehmen (Fork).
+
+```mermaid
+timeline
+    title Variante B: Gemeinde-Labor
+    section Vorbereitung
+        T0 bis T+2 : Verein gründen : Gemeinde wählen (mit Parlament, nächste Wahl in Reichweite)
+        T+2 bis T+6 : Lokale Themen sammeln : Erste Abstimmungen zu Gemeindegeschäften
+    section Wahl
+        bis Wahltermin : Kandidierende per DAO bestimmen : Liste einreichen : Wahlkampf mit Abstimmungsergebnissen
+    section Nach der Wahl
+        mit Sitz : Jedes Parlamentsgeschäft als DAO-Abstimmung : Abweichungen öffentlich begründen
+        ohne Sitz : Positionen zu Gemeindegeschäften veröffentlichen : Nächste Wahl vorbereiten
+        danach : Weitere Gemeinden gründen Ableger : Dachorganisation (Verfassung Art. 11)
+```
+
+### Variante C: Initiativ-Bewegung
+
+Swiss DePa kandidiert vorerst nicht, sondern wirkt über Initiativen und Referenden. Die DAO wählt Thema und Text, der Verein trägt Kampagne und Finanzen. Eine eidgenössische Initiative braucht 100'000 Unterschriften in 18 Monaten, ein Referendum 50'000 in 100 Tagen; kantonale Hürden sind tiefer und eignen sich als Einstieg.
+
+```mermaid
+timeline
+    title Variante C: Initiativ-Bewegung
+    section Aufbau
+        T0 bis T+3 : Verein gründen : Themenwahl per DAO (Typ 2, konkurrierende Themen)
+        T+3 bis T+6 : Initiativtext per DAO ausarbeiten : Bündnispartner suchen
+    section Kantonal
+        T+6 bis T+12 : Kantonale Initiative lancieren : Unterschriften sammeln
+    section Eidgenössisch
+        T+12 bis T+30 : Eidgenössische Initiative oder Referendum : Kampagne
+        danach : Entscheid per DAO, ob Swiss DePa kandidiert (weiter mit A oder B)
+```
+
+### Variante D: Plattform für Gewählte anderer Parteien
+
+Swiss DePa stellt keine eigenen Listen, sondern bietet die Abstimmungsplattform an. Gewählte aus beliebigen Parteien verpflichten sich, in bestimmten Themen nach den DAO-Ergebnissen zu stimmen. Swiss DePa empfiehlt diese Personen zur Wahl.
+
+```mermaid
+timeline
+    title Variante D: Plattform
+    section Aufbau
+        T0 bis T+6 : Voting-App mit e-ID : Selbstverpflichtung formulieren : Themenbereiche festlegen
+    section Partner
+        T+6 bis T+12 : Gewählte ansprechen (Gemeinde, Kanton) : Erste Selbstverpflichtung
+        T+12 bis T+24 : Regelmässige Abstimmungen zu Parlamentsgeschäften : Wahlempfehlungen
+    section Ausbau
+        danach : Verein für Finanzen und Empfehlungen : Entscheid per DAO über eigene Listen
+```
+
+### Welche Variante passt?
+
+```mermaid
+flowchart TD
+    A{"Wie viele aktive<br/>Leute gibt es?"} -- "unter 10" --> B{"Gute Kontakte<br/>in die Politik?"}
+    A -- "10 bis 50" --> C{"Lokal an einem Ort<br/>verankert?"}
+    A -- "über 50" --> E{"Gibt es ein Thema,<br/>das viele bewegt?"}
+    B -- "ja" --> VD["Variante D: Plattform"]
+    B -- "nein" --> VA["Variante A: Wirkung zuerst"]
+    C -- "ja" --> VB["Variante B: Gemeinde-Labor"]
+    C -- "nein" --> VA
+    E -- "ja" --> VC["Variante C: Initiativ-Bewegung"]
+    E -- "nein" --> VA
+```
+
+Die Varianten schliessen sich nicht aus: A lässt sich jederzeit mit B (sobald eine Ortsgruppe entsteht) oder C (sobald ein Thema trägt) ergänzen.
+
+## Hürden im Schweizer Recht
+
+| Thema | Regel | Folge für Swiss DePa |
+|---|---|---|
+| Rechtsform | Parteien sind in der Regel Vereine (ZGB Art. 60 ff.); ein Vorstand ist Pflicht | Vorstand nur ausführend, an DAO gebunden |
+| Gewählte | Instruktionsverbot (BV Art. 161) | Selbstverpflichtung statt Weisung |
+| Nationalratslisten | Ohne Eintrag im Parteiregister braucht jede Liste je nach Kanton 100–400 Unterschriften | Bis zum Registereintrag Unterschriften einplanen |
+| Parteiregister | Verein und mindestens ein Nationalratssitz oder je ein Sitz in drei Kantonsparlamenten | Erst nach ersten Wahlerfolgen erreichbar |
+| Volksinitiative | 100'000 Unterschriften in 18 Monaten; Initiativkomitee aus Stimmberechtigten | Nur mit vielen Mitgliedern oder Bündnispartnern |
+| Referendum | 50'000 Unterschriften in 100 Tagen | Kurze Frist, Abstimmung in der DAO muss schnell gehen |
+| Transparenz | Offenlegung von Spenden über den gesetzlichen Schwellen (Bund und einige Kantone) | Ohnehin alles offenlegen (Grundwert) |
+
+## Vorbilder
+
+| Projekt | Land | Was daraus zu lernen ist |
+|---|---|---|
+| Demoex | Schweden (Vallentuna) | Online-Partei mit Gemeinderatssitz ab 2002: Das Gemeinde-Labor (Variante B) funktioniert im Kleinen |
+| Piratenpartei mit LiquidFeedback | Deutschland, Schweiz | Wenig Beteiligung, Stimmen sammeln sich bei wenigen Delegierten, Streit um Anonymität |
+| Flux | Australien | Gewählte sollen nach Online-Abstimmungen stimmen; schwer, Wählende zu überzeugen |
+| Partido de la Red | Argentinien | Kandidatur mit dem Versprechen, nach Online-Abstimmungen zu stimmen |
+| DecentralizedAutonomousParty | – | Ähnliches Projekt, hat Austausch angeboten (Issue [Concept#1](https://github.com/Swiss-DePa/Concept/issues/1)) |
+
+## Offene Fragen
+
+- Welche Grundwerte gelten fest, und wie werden sie geändert (erhöhtes Mehr nach Verfassung Art. 9)?
+- Haben Mitglieder ohne Schweizer Stimmrecht ein Stimmrecht in der DAO (Verfassung Art. 4)?
+- Wie lange darf eine DAO-Abstimmung zu einem Parlamentsgeschäft dauern, damit das Ergebnis rechtzeitig vorliegt?
+- Wer haftet im Vorstand, und wie wird das Risiko abgefedert (Versicherung, Rotation)?
+- Welche Variante wählt Swiss DePa zum Start?
+
+Siehe auch: [Concept](README.md) · [Roadmap](Roadmap.md) · [KI-Sekretariat](KI-Sekretariat.md) · [Kategorien](Kategorien.md)

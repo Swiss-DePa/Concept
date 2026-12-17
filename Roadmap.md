@@ -2,6 +2,8 @@
 
 Die Roadmap hat bewusst kein Startdatum. Alle Zeitangaben sind relativ zum Start (**T0**), z.B. «T+3 Monate» = drei Monate nach Start. Die Dauern sind Vorschläge und werden angepasst, sobald klar ist, wie viele Leute mitarbeiten.
 
+Diese Roadmap beschreibt den Aufbau der DAO. Wie Swiss DePa als Partei politisch wirken kann, mit vier möglichen Wegen (Varianten A–D) und Diagrammen, steht in [Partei](Partei.md).
+
 ## Übersicht
 
 | Phase | Zeitraum | Ziel | Meilenstein |
