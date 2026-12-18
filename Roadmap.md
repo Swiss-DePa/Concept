@@ -45,7 +45,7 @@ Arbeitet die [Kategorien](Kategorien.md) aus.
 - **Website**: Domain, Inhalte, Verlinkungen (siehe [Puplic-Relation](https://github.com/Swiss-DePa/Puplic-Relation))
 - **Social Media Management**: festlegen, wer was wie betreut
 - **Kommunikation nach Aussen**, Grafik/Design
-- **Community Building** und **Onboarding** neuer Mitglieder (Discord-Vorstellung, Beitritt auf der DAO-Plattform)
+- **Community Building** und **Onboarding** neuer Mitglieder (Discord-Vorstellung, Aufnahme über die Voting-App)
 - **KI-Sekretariat** im Pilotbetrieb: eigenes GitHub-Konto, prüft Anliegen und erstellt Proposals (Merges noch mit Label `aufbauphase`)
 - **Voting-App** entwickeln; erste Proposals als Testlauf
 

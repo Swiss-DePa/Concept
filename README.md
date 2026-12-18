@@ -24,9 +24,9 @@ Swiss DePa befindet sich in der Aufbauphase. Discord dient als internes Kommunik
 
 ## Swiss DePa in Zukunft
 ### DAO
-Mit der Fertigstellung der Aufbauphase soll Swiss DePa in eine Dezentralisierte Autonome Organisation auf [Soonaverse](https://soonaverse.com/space/0xfb239ac24ef62fcf7093a455c531ecd038cac412/overview) umgewandelt werden. Ziel bleibt eine aktivere Teilnahme an der Politik, die auch effektiv wirken kann. Durch die Struktur einer DAO soll eine Plattform geschaffen werden, die das Einbringen einer politischen Meinung vereinfacht und das Erarbeiten von konstruktiven Lösungsvorschlägen ermöglicht.
+Mit der Fertigstellung der Aufbauphase soll Swiss DePa vollständig als Dezentralisierte Autonome Organisation arbeiten. Die DAO läuft als Git-Repository ([Swiss-DePa/dao](https://github.com/Swiss-DePa/dao)) mit eigener Voting-App und einem [KI-Sekretariat](KI-Sekretariat.md). Ziel bleibt eine aktivere Teilnahme an der Politik, die auch effektiv wirken kann. Durch die Struktur einer DAO soll eine Plattform geschaffen werden, die das Einbringen einer politischen Meinung vereinfacht und das Erarbeiten von konstruktiven Lösungsvorschlägen ermöglicht.
 
-> **Hinweis:** Soonaverse wurde 2024 eingestellt. Stattdessen läuft die DAO als Git-Repository ([Swiss-DePa/dao](https://github.com/Swiss-DePa/dao)) mit eigener Voting-App und einem [KI-Sekretariat](KI-Sekretariat.md).
+> **Geschichte:** Ursprünglich war Soonaverse als DAO-Plattform vorgesehen; sie wurde 2024 eingestellt.
 
 #### Vergleich DAO und Verein
 Praktisch alle Parteien in der Schweiz sind Vereine. Eine DePa wäre anstelle eines Vereines ein DAO. Da eine DAO in der Schweiz kein Rechtsträger ist, braucht Swiss DePa für Kandidaturen, Initiativen und Finanzen voraussichtlich trotzdem einen Verein als rechtliche Hülle; die Entscheide fallen intern in der DAO.
