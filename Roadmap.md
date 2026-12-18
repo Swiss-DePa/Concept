@@ -38,7 +38,7 @@ Arbeitet die [Kategorien](Kategorien.md) aus.
 - **Erste Vernehmlassungsantwort** als gemeinsamer Testlauf: Swiss DePa wirkt, bevor sie kandidiert (Variante A in [Partei](Partei.md))
 - **DAO-Infrastruktur** (entschieden, siehe [KI-Sekretariat](KI-Sekretariat.md)): GitHub-Repository [Swiss-DePa/dao](https://github.com/Swiss-DePa/dao) für Regeln und Proposals, eigene Voting-App für Abstimmungen und Identität
   - Verfassungsentwurf im dao-Repo fertigstellen (offene Werte festlegen)
-  - Voting-App spezifizieren: Liquid Democracy, Multi-Option mit Stichfrage, Identitätsprüfung, signierte Ergebnisse
+  - Voting-App spezifizieren: Liquid Democracy, Multi-Option mit Stichfrage, Identitätsprüfung, signierte Ergebnisse (Entwurf: [Voting-App](Voting-App.md))
 
 ## Phase 2 – Auftritt (T+3 bis T+6 Monate)
 

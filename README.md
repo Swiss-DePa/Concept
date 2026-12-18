@@ -53,4 +53,4 @@ Reputation-System:
 - Klare Regelungen zur Spaltung der DAO
 - Übergeordnete DAO, ähnlich einem Dachverband bei Vereinen
 
-Siehe auch: [Partei](Partei.md) · [Kategorien](Kategorien.md) · [Roadmap](Roadmap.md) · [KI-Sekretariat](KI-Sekretariat.md)
+Siehe auch: [Partei](Partei.md) · [Voting-App](Voting-App.md) · [Kategorien](Kategorien.md) · [Roadmap](Roadmap.md) · [KI-Sekretariat](KI-Sekretariat.md)

@@ -167,7 +167,7 @@ Swiss DePa tritt mit dem auf, was sie unterscheidet: dem offenen Weg zu jedem En
 
 ## Mitgliedschaft und Identität
 
-Für «eine Person, eine Stimme» bietet sich die **staatliche e-ID** an (vom Volk im September 2025 angenommen, Einführung geplant 2026). Die Voting-App prüft damit nur die nötigen Eigenschaften (einmalig, in der Schweiz stimmberechtigt oder nicht), ohne den Namen in der DAO zu zeigen. IOTA DID bleibt eine Option für später (siehe [Identity-Verification](https://github.com/Swiss-DePa/Identity-Verification)).
+Für «eine Person, eine Stimme» bietet sich die **staatliche e-ID** an (vom Volk im September 2025 angenommen, Einführung geplant 2026). Die [Voting-App](Voting-App.md) prüft damit nur die nötigen Eigenschaften (einmalig, in der Schweiz stimmberechtigt oder nicht), ohne den Namen in der DAO zu zeigen. IOTA DID bleibt eine Option für später (siehe [Identity-Verification](https://github.com/Swiss-DePa/Identity-Verification)).
 
 ```mermaid
 flowchart LR
@@ -312,7 +312,7 @@ Die Varianten schliessen sich nicht aus: A lässt sich jederzeit mit B (sobald e
 | Piratenpartei mit LiquidFeedback | Deutschland, Schweiz | Wenig Beteiligung, Stimmen sammeln sich bei wenigen Delegierten, Streit um Anonymität |
 | Flux | Australien | Gewählte sollen nach Online-Abstimmungen stimmen; schwer, Wählende zu überzeugen |
 | Partido de la Red | Argentinien | Kandidatur mit dem Versprechen, nach Online-Abstimmungen zu stimmen |
-| DecentralizedAutonomousParty | – | Ähnliches Projekt, hat Austausch angeboten (Issue [Concept#1](https://github.com/Swiss-DePa/Concept/issues/1)) |
+| DecentralizedAutonomousParty | – | Ähnliches Projekt, bot 2024 einen Austausch an (Issue [Concept#1](https://github.com/Swiss-DePa/Concept/issues/1)); vermutlich nicht mehr aktiv. Swiss DePa baut eigenständig weiter (Entscheid Dezember 2026) |
 
 ## Offene Fragen
 
@@ -323,4 +323,4 @@ Die Varianten schliessen sich nicht aus: A lässt sich jederzeit mit B (sobald e
 - Wer haftet im Vorstand, und wie wird das Risiko abgefedert (Versicherung, Rotation)?
 - Welche Variante wählt Swiss DePa zum Start?
 
-Siehe auch: [Concept](README.md) · [Roadmap](Roadmap.md) · [KI-Sekretariat](KI-Sekretariat.md) · [Kategorien](Kategorien.md)
+Siehe auch: [Concept](README.md) · [Voting-App](Voting-App.md) · [Roadmap](Roadmap.md) · [KI-Sekretariat](KI-Sekretariat.md) · [Kategorien](Kategorien.md)
