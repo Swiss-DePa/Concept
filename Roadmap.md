@@ -37,7 +37,7 @@ Arbeitet die [Kategorien](Kategorien.md) aus.
 - **Grundwerte** der Partei zur Abstimmung bringen und [Statuten-Entwurf](Statuten-Entwurf.md) bereinigen (siehe [Partei](Partei.md))
 - **Erste Vernehmlassungsantwort** als gemeinsamer Testlauf: Swiss DePa wirkt, bevor sie kandidiert (Variante A in [Partei](Partei.md))
 - **DAO-Infrastruktur** (entschieden, siehe [KI-Sekretariat](KI-Sekretariat.md)): GitHub-Repository [Swiss-DePa/dao](https://github.com/Swiss-DePa/dao) für Regeln und Proposals, eigene Voting-App für Abstimmungen und Identität
-  - Verfassungsentwurf im dao-Repo fertigstellen (offene Werte festlegen)
+  - Verfassungsentwurf im dao-Repo fertigstellen (offene Werte festlegen, Vorschläge in [Offene Werte](Offene-Werte.md))
   - Voting-App spezifizieren: Liquid Democracy, Multi-Option mit Stichfrage, Identitätsprüfung, signierte Ergebnisse (Entwurf: [Voting-App](Voting-App.md))
 
 ## Phase 2 – Auftritt (T+3 bis T+6 Monate)
