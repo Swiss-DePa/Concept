@@ -30,7 +30,7 @@ Die Schweiz kennt mit Initiative und Referendum bereits viel direkte Demokratie.
 
 ### Grundwerte
 
-Damit die Partei wählbar und berechenbar ist, braucht sie einige **Grundwerte**, die nicht bei jeder Abstimmung neu verhandelt werden. Sie lassen sich nur mit erhöhtem Mehr ändern (Verfassung Art. 9). Vorschlag zur ersten Abstimmung:
+Damit die Partei wählbar und berechenbar ist, braucht sie einige **Grundwerte**, die nicht bei jeder Abstimmung neu verhandelt werden. Sie stehen in der Verfassung (Art. 2a), gehen allen anderen Regeln vor und lassen sich nur mit drei Vierteln der Stimmen bei mindestens 30 % Beteiligung ändern (Art. 9):
 
 1. **Transparenz:** Entscheide, Abstimmungsergebnisse und Finanzen sind öffentlich. Spenden werden ab dem ersten Franken offengelegt.
 2. **Mitbestimmung:** Jedes Mitglied hat eine Stimme und kann sie pro Themenbereich selbst abgeben oder delegieren. Delegationen sind jederzeit widerrufbar.

@@ -22,7 +22,7 @@ Unter dem Namen «Swiss DePa» (Swiss Decentralized Party) besteht ein Verein im
 1. Massgebend für alle Sachentscheide des Vereins sind die Beschlüsse der DAO Swiss DePa nach deren Verfassung.
 2. Ein Beschluss der DAO gilt als Beschluss der Urabstimmung nach Art. 7, sofern er nach der Verfassung der DAO zustande gekommen ist und das Ergebnis im Repository der DAO veröffentlicht ist.
 3. Kein Organ des Vereins darf einen Beschluss fassen, der einem Beschluss der DAO widerspricht.
-4. Die Grundwerte von Swiss DePa (Partei, Abschnitt «Grundwerte») sind Teil dieser Statuten. Ein Beschluss, der sie verletzt, ist nichtig.
+4. Die Grundwerte von Swiss DePa (Verfassung der DAO Art. 2a) sind Teil dieser Statuten. Ein Beschluss, der sie verletzt, ist nichtig.
 
 ## Art. 4 Mitgliedschaft
 

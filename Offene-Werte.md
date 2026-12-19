@@ -4,12 +4,14 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 
 **So wird entschieden:** In der Aufbauphase (Verfassung Art. 10) entscheiden die Leads nach dem Kollegialitätsprinzip. Pro Gruppe (A bis E) ein Pull Request mit Label `aufbauphase`, der die gewählten Werte in das jeweilige Dokument einsetzt. Mit der ersten Abstimmung über die Voting-App werden alle Werte zusammen mit der Verfassung bestätigt.
 
+**Stand:** Gruppen A und B sind entschieden und in der Verfassung eingesetzt ([dao#3](https://github.com/Swiss-DePa/dao/pull/3)); Art. 11 Abs. 2 (B6) bleibt bewusst offen. E1 (Grundwerte): [dao#4](https://github.com/Swiss-DePa/dao/pull/4). Die Tabellen A und B zeigen die Vorschläge, wie sie übernommen wurden.
+
 **Leitlinien für die Vorschläge:**
 - **Klein anfangen:** Schwellen wachsen mit der Mitgliederzahl (Prozent mit Mindestwert), damit sie bei 20 wie bei 2000 Mitgliedern funktionieren.
 - **Schweizer Vorbilder:** Fristen und Mehrheiten orientieren sich an Volksrechten und Vereinspraxis.
 - **Schutz vor Übernahme:** Wo eine kleine, organisierte Gruppe viel bewirken könnte, gilt ein höheres Mehr oder eine Mindestbeteiligung.
 
-## A. Abstimmen (Verfassung, vor dem ersten Testlauf)
+## A. Abstimmen (Verfassung) – entschieden
 
 | # | Was | Wo | Vorschlag | Begründung |
 |---|---|---|---|---|
@@ -25,7 +27,7 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 | A10 | Gleichstand (A + B) gegen C zählt als C, mit Sperre | Art. 6 Abs. 1 (Annahme) | **bestätigen** | Bei Gleichstand bleibt es beim Bisherigen, wie bei Volksabstimmungen |
 | A11 | Typ 2 in zwei Runden statt einem Stimmzettel | Art. 6 Abs. 2 (Annahme) | **bestätigen** | Die DAO ist nicht an das Bundesrecht für amtliche Abstimmungen gebunden; zwei Runden sind klarer |
 
-## B. Verfassung: Rechte, Schutz, Änderung
+## B. Verfassung: Rechte, Schutz, Änderung – entschieden
 
 | # | Was | Wo | Vorschlag | Begründung |
 |---|---|---|---|---|
@@ -69,7 +71,7 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 
 | # | Was | Wo | Vorschlag | Begründung |
 |---|---|---|---|---|
-| E1 | Grundwerte | Partei, «Grundwerte» | **Die fünf vorgeschlagenen Grundwerte in die Verfassung aufnehmen** (neuer Artikel) | Erste inhaltliche Weichenstellung |
+| E1 | Grundwerte | Partei, «Grundwerte» | **Die fünf vorgeschlagenen Grundwerte in die Verfassung aufnehmen** (Art. 2a, [dao#4](https://github.com/Swiss-DePa/dao/pull/4)) | Erste inhaltliche Weichenstellung |
 | E2 | Start-Variante | Partei, «Mögliche Roadmaps» | **Variante A: Wirkung zuerst** | Passt zu wenigen aktiven Leuten, braucht weder Verein noch Wahlerfolg |
 | E3 | Themenbereiche für die Delegation | Voting-App 3.2 | **Finanzen, Umwelt und Energie, Bildung, Digitales, Gesellschaft, Organisation** (Organisation = interne Regeln von Swiss DePa) | Wenige, breite Bereiche, damit Delegationen überschaubar bleiben |
 | E4 | Subnet Governance Network, Annahmen A1–A4, A6, A7 (Abschnitt 7.3) | technical-system | **bestätigen** | A1 entspricht A10 oben; die übrigen sind technische Arbeitsannahmen |
