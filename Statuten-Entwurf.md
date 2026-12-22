@@ -1,11 +1,11 @@
 # Statuten des Vereins Swiss DePa (Entwurf)
 
-> **Status:** Entwurf zur Diskussion, nicht rechtlich geprüft. Werte, die noch festzulegen sind, sind mit **[offen]** markiert.
+> **Status:** Entwurf zur Diskussion, nicht rechtlich geprüft. Die Werte sind mit Gruppe C der [offenen Werte](Offene-Werte.md) festgelegt; Sitz, Datum und Ort werden an der Gründung eingetragen.
 > Der Verein ist die rechtliche Hülle der DAO Swiss DePa (siehe [Partei](Partei.md) und [Verfassung der DAO](https://github.com/Swiss-DePa/dao/blob/main/verfassung/Verfassung.md)). Die Statuten sind so gebaut, dass alle Sachentscheide in der DAO fallen und der Verein sie nur umsetzt. Wo das Vereinsrecht (ZGB Art. 60–79) zwingend etwas anderes verlangt, geht das Gesetz vor.
 
 ## Art. 1 Name und Sitz
 
-Unter dem Namen «Swiss DePa» (Swiss Decentralized Party) besteht ein Verein im Sinne von Art. 60 ff. ZGB mit Sitz in **[offen: Gemeinde]**.
+Unter dem Namen «Swiss DePa» (Swiss Decentralized Party) besteht ein Verein im Sinne von Art. 60 ff. ZGB mit Sitz in **[an der Gründung festlegen: Wohngemeinde eines Gründungsmitglieds]**.
 
 ## Art. 2 Zweck
 
@@ -29,7 +29,7 @@ Unter dem Namen «Swiss DePa» (Swiss Decentralized Party) besteht ein Verein im
 1. Mitglied kann jede natürliche Person werden, die ihre Identität über die Voting-App nachgewiesen hat und die Grundwerte anerkennt.
 2. Die Mitgliedschaft im Verein und in der DAO fallen zusammen. Wer in der DAO aufgenommen wird, ist Vereinsmitglied; wer austritt oder ausgeschlossen wird, verliert beide Mitgliedschaften.
 3. Das Mitgliederverzeichnis führt die Voting-App. Der Vorstand erhält Einsicht nur, soweit das Gesetz es verlangt (z. B. Einberufung nach Art. 64 Abs. 3 ZGB).
-4. Ob und mit welchen Rechten Personen ohne Schweizer Stimmrecht Mitglied werden: **[offen]**, nach Verfassung der DAO Art. 4.
+4. Stimmberechtigt sind alle volljährigen Mitglieder mit Wohnsitz in der Schweiz, unabhängig von der Staatsangehörigkeit (Verfassung der DAO Art. 4 Abs. 5). Kandidieren kann nur, wer am Wahlort wählbar ist.
 
 ## Art. 5 Austritt und Ausschluss
 
@@ -56,35 +56,35 @@ Die Organe des Vereins sind:
    - Aufstellung von Wahllisten und Beschlüsse über Initiativen und Referenden;
    - Ausschluss von Mitgliedern;
    - Auflösung des Vereins.
-3. Für Änderungen der Statuten, der Grundwerte und für die Auflösung gilt das erhöhte Mehr nach Verfassung der DAO Art. 9: **[offen]**.
+3. Für Änderungen der Statuten, der Grundwerte und für die Auflösung gilt das erhöhte Mehr nach Verfassung der DAO Art. 9: zwei Drittel der Stimmen bei einer Beteiligung von mindestens 20 %, für die Grundwerte drei Viertel bei mindestens 30 %.
 
 ## Art. 8 Vereinsversammlung
 
 1. Eine Vereinsversammlung findet nur statt, wenn das Gesetz sie zwingend verlangt, insbesondere wenn ein Fünftel der Mitglieder sie verlangt (Art. 64 Abs. 3 ZGB).
-2. Sie kann online durchgeführt werden. Die Einladung erfolgt mindestens **[offen: 20]** Tage im Voraus über die Voting-App und das Repository.
+2. Sie kann online durchgeführt werden. Die Einladung erfolgt mindestens 20 Tage im Voraus über die Voting-App und das Repository.
 3. Beschlüsse der Vereinsversammlung, die nicht zwingend ihr vorbehalten sind, werden der Urabstimmung zur Bestätigung vorgelegt.
 
 ## Art. 9 Vorstand
 
-1. Der Vorstand besteht aus **[offen: drei]** Mitgliedern. Er konstituiert sich selbst.
-2. Die Mitglieder des Vorstands werden durch Urabstimmung für **[offen: ein Jahr]** gewählt (Trial Phase) und sind höchstens **[offen: dreimal]** wiederwählbar. Sie können jederzeit durch Urabstimmung abberufen werden.
+1. Der Vorstand besteht aus drei Mitgliedern. Er konstituiert sich selbst.
+2. Die Mitglieder des Vorstands werden durch Urabstimmung für ein Jahr gewählt (Trial Phase) und sind höchstens dreimal wiederwählbar (insgesamt höchstens 4 Jahre). Sie können jederzeit durch Urabstimmung abberufen werden.
 3. Der Vorstand führt die Beschlüsse der DAO aus. Er hat keine eigenen Sachkompetenzen. Insbesondere:
    - vertritt er den Verein gegen aussen und reicht Listen, Unterschriften und Stellungnahmen ein, die die DAO beschlossen hat;
    - führt er das Konto und die Buchhaltung;
-   - tätigt er Ausgaben nur im Rahmen des genehmigten Budgets; Ausgaben über **[offen: CHF]** im Einzelfall brauchen ein angenommenes Proposal.
+   - tätigt er Ausgaben nur im Rahmen des genehmigten Budgets; Ausgaben über CHF 500 im Einzelfall brauchen ein angenommenes Proposal.
 4. Der Verein wird durch die Kollektivunterschrift zu zweien von Mitgliedern des Vorstands verpflichtet.
 5. Der Vorstand veröffentlicht jede Handlung, die er im Namen des Vereins vornimmt, im Repository der DAO mit Verweis auf den zugrunde liegenden Beschluss.
-6. Ist ein Fall dringend und liegt kein Beschluss vor (z. B. eine Frist läuft ab), kann der Vorstand vorsorglich handeln. Er legt die Handlung innert **[offen: sieben]** Tagen der Urabstimmung zur Bestätigung vor.
+6. Ist ein Fall dringend und liegt kein Beschluss vor (z. B. eine Frist läuft ab), kann der Vorstand vorsorglich handeln. Er legt die Handlung innert sieben Tagen der Urabstimmung zur Bestätigung vor.
 
 ## Art. 10 Rechnungsprüfung
 
-1. Die Urabstimmung wählt **[offen: zwei]** Rechnungsprüfende, die nicht dem Vorstand angehören.
+1. Die Urabstimmung wählt zwei Rechnungsprüfende, die nicht dem Vorstand angehören.
 2. Wird der Verein nach Art. 69b ZGB revisionspflichtig, wählt die Urabstimmung eine Revisionsstelle.
 
 ## Art. 11 Finanzen
 
 1. Die Mittel des Vereins sind Mitgliederbeiträge, Mandatsabgaben, Spenden und weitere Einnahmen.
-2. Der Mitgliederbeitrag beträgt **[offen: CHF 0 / freiwillig]**. Niemand wird aus finanziellen Gründen von der Mitgliedschaft ausgeschlossen.
+2. Der Mitgliederbeitrag ist freiwillig; der Richtwert beträgt CHF 30 pro Jahr. Niemand wird aus finanziellen Gründen von der Mitgliedschaft ausgeschlossen.
 3. Spenden werden ab dem ersten Franken mit Name der spendenden Person bzw. Organisation veröffentlicht. Anonyme Spenden werden zurückgewiesen; ist das nicht möglich, gehen sie an eine gemeinnützige Organisation.
 4. Buchhaltung und Jahresrechnung sind öffentlich.
 5. Das Geschäftsjahr entspricht dem Kalenderjahr.
@@ -114,7 +114,7 @@ Gründen Mitglieder nach Verfassung der DAO Art. 11 eine eigene DAO (Fork), rege
 
 ## Art. 17 Inkrafttreten
 
-Diese Statuten wurden an der Gründungsversammlung vom **[offen: Datum]** in **[offen: Ort]** angenommen und treten sofort in Kraft.
+Diese Statuten wurden an der Gründungsversammlung vom **[an der Gründung eintragen: Datum]** in **[an der Gründung eintragen: Ort]** angenommen und treten sofort in Kraft.
 
 ---
 

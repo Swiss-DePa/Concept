@@ -149,10 +149,10 @@ Weil die DAO Gewählte rechtlich nicht binden kann, unterschreiben alle Kandidie
 
 Swiss DePa braucht wenig Geld für den Betrieb (Voting-App, Server, Domain) und mehr für Wahlkämpfe und Unterschriftensammlungen. Vorgesehen sind:
 
-- **Mitgliederbeiträge:** freiwillig oder sehr tief, damit niemand aus finanziellen Gründen ausgeschlossen ist. Die Höhe legt die DAO fest.
+- **Mitgliederbeiträge:** freiwillig, Richtwert CHF 30 pro Jahr, damit niemand aus finanziellen Gründen ausgeschlossen ist.
 - **Spenden:** ab dem ersten Franken mit Name veröffentlicht; anonyme Spenden werden abgelehnt.
-- **Mandatsabgaben:** Gewählte geben einen Teil ihrer Entschädigung ab; die Höhe legt die DAO fest.
-- **Budget per Abstimmung:** Jede Ausgabe über einer festen Schwelle braucht ein angenommenes Proposal. Die Buchhaltung ist öffentlich.
+- **Mandatsabgaben:** Gewählte geben 10 % ihrer Entschädigung ab.
+- **Budget per Abstimmung:** Jede Ausgabe über CHF 500 im Einzelfall braucht ein angenommenes Proposal. Die Buchhaltung ist öffentlich.
 
 Ein Community Token oder NFT ([DAOmanagement](https://github.com/petter1/DAOmanagement)) ist bewusst nicht vorgesehen: Er würde den Eindruck erwecken, Stimmen liessen sich kaufen, und wirft rechtliche Fragen auf.
 
@@ -175,7 +175,7 @@ flowchart LR
     B --> C["Voting-App:<br/>Nachweis mit e-ID"]
     C --> D{"In der Schweiz<br/>stimmberechtigt?"}
     D -- "ja" --> E["Mitglied<br/>volles Stimmrecht"]
-    D -- "nein" --> F["Mitglied<br/>Stimmrecht nach Verfassung Art. 4 (offen)"]
+    D -- "nein" --> F["Mitglied<br/>Stimmrecht: volljährig,<br/>Wohnsitz CH (Verfassung Art. 4)"]
     E --> G["Abstimmen, delegieren,<br/>kandidieren"]
     F --> H["Abstimmen und delegieren<br/>(je nach Regel)"]
 ```
@@ -316,11 +316,8 @@ Die Varianten schliessen sich nicht aus: A lässt sich jederzeit mit B (sobald e
 
 ## Offene Fragen
 
-- Bestätigen die Mitglieder die fünf Grundwerte, und wie hoch ist das erhöhte Mehr für ihre Änderung (Verfassung Art. 9)?
-- Wie hoch sind Mitgliederbeitrag, Mandatsabgabe und die Ausgabenschwelle für ein Budget-Proposal?
-- Haben Mitglieder ohne Schweizer Stimmrecht ein Stimmrecht in der DAO (Verfassung Art. 4)?
 - Wie lange darf eine DAO-Abstimmung zu einem Parlamentsgeschäft dauern, damit das Ergebnis rechtzeitig vorliegt?
-- Wer haftet im Vorstand, und wie wird das Risiko abgefedert (Versicherung, Rotation)?
+- Welche Vereinshaftpflichtversicherung deckt den Vorstand ab, sobald der Verein Geld verwaltet?
 - Welche Variante wählt Swiss DePa zum Start?
 
 Siehe auch: [Concept](README.md) · [Voting-App](Voting-App.md) · [Roadmap](Roadmap.md) · [KI-Sekretariat](KI-Sekretariat.md) · [Kategorien](Kategorien.md)
