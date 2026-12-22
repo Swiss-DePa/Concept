@@ -4,7 +4,7 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 
 **So wird entschieden:** In der Aufbauphase (Verfassung Art. 10) entscheiden die Leads nach dem Kollegialitätsprinzip. Pro Gruppe (A bis E) ein Pull Request mit Label `aufbauphase`, der die gewählten Werte in das jeweilige Dokument einsetzt. Mit der ersten Abstimmung über die Voting-App werden alle Werte zusammen mit der Verfassung bestätigt.
 
-**Stand:** Gruppen A und B sind entschieden und in der Verfassung eingesetzt ([dao#3](https://github.com/Swiss-DePa/dao/pull/3)); Art. 11 Abs. 2 (B6) bleibt bewusst offen. E1 (Grundwerte): [dao#4](https://github.com/Swiss-DePa/dao/pull/4). Die Tabellen A und B zeigen die Vorschläge, wie sie übernommen wurden.
+**Stand:** Gruppen A und B sind entschieden und in der Verfassung eingesetzt ([dao#3](https://github.com/Swiss-DePa/dao/pull/3)); Art. 11 Abs. 2 (B6) bleibt bewusst offen. E1 (Grundwerte): [dao#4](https://github.com/Swiss-DePa/dao/pull/4). Gruppe C ist in den [Statuten-Entwurf](Statuten-Entwurf.md) und in [Partei](Partei.md) eingesetzt; Sitz (C1) und Datum/Ort (C11) werden an der Gründung eingetragen, C10 (Versicherung) wird geprüft, sobald der Verein Geld verwaltet. Die Tabellen A bis C zeigen die Vorschläge, wie sie übernommen wurden.
 
 **Leitlinien für die Vorschläge:**
 - **Klein anfangen:** Schwellen wachsen mit der Mitgliederzahl (Prozent mit Mindestwert), damit sie bei 20 wie bei 2000 Mitgliedern funktionieren.
@@ -38,7 +38,7 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 | B5 | Not-Aus des KI-Sekretariats | Art. 8 Abs. 4; Voting-App 6 | **Jedes Vorstandsmitglied allein oder 1 % der Mitglieder (mindestens 3)**; der Not-Aus gilt sofort und muss innert **14 Tagen** per Abstimmung bestätigt oder aufgehoben werden | Muss schnell wirken; die Bestätigung verhindert Missbrauch |
 | B6 | Verhältnis zu abgespaltenen Gruppen | Art. 11 Abs. 2 | **Vorerst offen lassen**; Regel erst, wenn eine Spaltung absehbar ist | Ohne konkreten Fall lässt sich keine sinnvolle Dachorganisation entwerfen |
 
-## C. Verein (Statuten, vor der Gründung)
+## C. Verein (Statuten, vor der Gründung) – entschieden
 
 | # | Was | Wo | Vorschlag | Begründung |
 |---|---|---|---|---|
