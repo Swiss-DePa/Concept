@@ -30,7 +30,7 @@ Arbeitet die [Kategorien](Kategorien.md) aus.
 - **Voting System**
   - Kriterien festlegen
   - Delegiersystem (Liquid Democracy) definieren, siehe [Funktionsweise](README.md#funktionsweise-von-swiss-depa)
-  - Abstimmungslogik ausformulieren. **Entschieden:** Multi-Option-Logik mit Stichfrage gemäss [Subnet Governance Network](https://github.com/Swiss-DePa/technical-system/blob/main/Subnet%20Governance%20Network.md), Abschnitt 4.2 (Typ 1: Ja / Nein mit Überarbeitung / Nein mit Status quo; Typ 2: konkurrierende Vorschläge mit Stichfrage)
+  - Abstimmungslogik ausformulieren. **Entschieden:** Multi-Option-Logik mit Stichfrage gemäss [Subnet Governance Network](https://github.com/Swiss-DePa/technical-system/blob/main/Subnet%20Governance%20Network.md), Abschnitt 4.2 (Typ 1: Ja / Nein, Änderung nötig (mit Begründung) / Nein, keine Änderung nötig, entschieden wird mit absoluter Mehrheit; Typ 2: konkurrierende Vorschläge mit Stichfrage)
 - **Identitätsvalidierung**: Tag System, wer darf was voten, wo schreiben, was lesen
 - **Anerkennungs-System**: Reputation, Trial Phase, Vertrauen als Grundsatz
 - **Constitution** (Entwurf) und Regeln zur Spaltung bzw. Dachorganisation

@@ -17,15 +17,15 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 |---|---|---|---|---|
 | A1 | Unterstützungsschwelle | Verfassung Art. 5 Abs. 2; Voting-App 3.3 | **1 % der Mitglieder, mindestens 3** | Filtert Einzelanliegen, ohne kleine Gruppen zu blockieren |
 | A2 | Frist für die Unterstützung | Art. 5 Abs. 2 | **30 Tage** | Lange genug für Gelegenheitsmitglieder; danach verfällt das Proposal |
-| A3 | Abstimmungsdauer | Art. 6 Abs. 3; Voting-App 3.4 | **14 Tage** | Zwei Wochenenden; üblich bei Urabstimmungen |
+| A3 | Abstimmungsdauer | Art. 6 Abs. 5; Voting-App 3.4 | **14 Tage** | Zwei Wochenenden; üblich bei Urabstimmungen |
 | A4 | Verkürzte Dauer bei fester Frist (Vernehmlassung, Parlamentsgeschäft) | Voting-App 3.4 | **5 Tage**, nur wenn eine externe Frist es verlangt und das KI-Sekretariat dies im Proposal begründet | Sonst verpasst Swiss DePa Fristen |
-| A5 | Dauer der zweiten Runde (Stichfrage, Typ 2) | Art. 6 Abs. 2 | **7 Tage** | Nur noch zwei Optionen, weniger Aufwand |
-| A6 | Neue Abstimmung nach Überarbeitungsauftrag | Art. 6 Abs. 1 | **innert 3 Monaten** | Hält das Thema lebendig, gibt Zeit für eine echte Überarbeitung |
-| A7 | Sperrfrist, wenn Status quo gewinnt | Art. 6 Abs. 1 | **6 Monate** | Beispielwert aus dem Subnet Governance Network 4.2 |
-| A8 | Vorzeitige Entsperrung | Art. 6 Abs. 1 | **doppelte Unterstützungsschwelle** (2 %, mindestens 6) | Wie eine «Initiative» gegen die Sperre |
-| A9 | Maximale Zahl erfolgloser Überarbeitungen | Art. 6 Abs. 1 | **2** | Danach Sperre nach A7 |
-| A10 | Gleichstand (A + B) gegen C zählt als C, mit Sperre | Art. 6 Abs. 1 (Annahme) | **bestätigen** | Bei Gleichstand bleibt es beim Bisherigen, wie bei Volksabstimmungen |
-| A11 | Typ 2 in zwei Runden statt einem Stimmzettel | Art. 6 Abs. 2 (Annahme) | **bestätigen** | Die DAO ist nicht an das Bundesrecht für amtliche Abstimmungen gebunden; zwei Runden sind klarer |
+| A5 | Dauer der zweiten Runde (Stichfrage, Typ 2) | Art. 6 Abs. 3 | **7 Tage** | Nur noch zwei Optionen, weniger Aufwand |
+| A6 | Neue Abstimmung, wenn keine Option die absolute Mehrheit erreicht | Art. 6 Abs. 2 | **innert 3 Monaten** | Hält das Thema lebendig, gibt Zeit für eine echte Überarbeitung |
+| A7 | Sperrfrist, wenn «keine Änderung nötig» die absolute Mehrheit erreicht | Art. 6 Abs. 2 | **6 Monate** | Beispielwert aus dem Subnet Governance Network 4.2 |
+| A8 | Vorzeitige Entsperrung | Art. 6 Abs. 2 | **doppelte Unterstützungsschwelle** (2 %, mindestens 6) | Wie eine «Initiative» gegen die Sperre |
+| A9 | Maximale Zahl neuer Fassungen ohne absolute Mehrheit | Art. 6 Abs. 2 | **2** | Danach Sperre nach A7 |
+| A10 | Absolute Mehrheit als Grundsatz; Begründung bei B Pflicht; ohne absolute Mehrheit neue Abstimmung auf Grundlage der Begründungen (ersetzt die Regel «Gleichstand zählt als C») | Art. 6 Abs. 1–2 | **geändert mit dao#4** | Weder ein klares Ja noch ein klares Nein: Die Gründe zeigen, wie die nächste Fassung aussehen muss |
+| A11 | Typ 2 in zwei Runden statt einem Stimmzettel | Art. 6 Abs. 3 (Annahme) | **bestätigen** | Die DAO ist nicht an das Bundesrecht für amtliche Abstimmungen gebunden; zwei Runden sind klarer |
 
 ## B. Verfassung: Rechte, Schutz, Änderung – entschieden
 

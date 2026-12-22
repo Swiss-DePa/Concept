@@ -58,11 +58,13 @@ Wer den Betrieb übernimmt, wird per Abstimmung bestimmt (Verfassung Art. 8 Abs.
 
 ### 3.4 Abstimmen
 
-**Typ 1, ein Proposal:** Optionen A) Ja, B) Nein, Überarbeitung nötig, C) Nein, Status quo.
+**Grundsatz:** Entschieden ist nur, was die absolute Mehrheit der gültigen Stimmen erhält. Sonst formuliert die DAO auf Grundlage der Begründungen eine neue Abstimmung (Verfassung Art. 6 Abs. 1).
 
-**Typ 2, konkurrierende Proposals:** Erste Runde Ja/Nein zu jedem Proposal plus Zusatzfrage «Falls keines angenommen wird: überarbeiten oder Status quo?». Werden mehrere angenommen, zweite Runde mit Stichfrage zwischen den beiden mit den meisten Ja-Stimmen.
+**Typ 1, ein Proposal:** Optionen A) Ja, diese Lösung stimmt; B) Nein, Änderung nötig, aber nicht diese Lösung; C) Nein, keine Änderung nötig. Wer B wählt, muss eine Begründung eingeben. Die App speichert die Begründungen getrennt von den Stimmen und veröffentlicht sie nach dem Ende ohne Bezug zur Person; das KI-Sekretariat fasst sie zusammen.
 
-- **Dauer:** **[offen]** (Verfassung Art. 6 Abs. 3). Für Geschäfte mit fester Frist (z. B. Vernehmlassung, Parlamentsgeschäft) kann eine kürzere Dauer gelten: **[offen]**.
+**Typ 2, konkurrierende Proposals:** Erste Runde Ja/Nein zu jedem Proposal plus Zusatzfrage «Falls keines angenommen wird: Änderung nötig (mit Begründung) oder keine Änderung nötig?». Werden mehrere angenommen, zweite Runde mit Stichfrage zwischen den beiden mit den meisten Ja-Stimmen.
+
+- **Dauer:** 14 Tage (Verfassung Art. 6 Abs. 5). Für Geschäfte mit fester Frist (z. B. Vernehmlassung, Parlamentsgeschäft) 5 Tage, vom KI-Sekretariat im Proposal begründet.
 - **Stimme ändern:** Bis zum Ende darf ein Mitglied seine Stimme beliebig oft ändern; es zählt die letzte. Das schützt vor Druck («zeig mir, wie du gestimmt hast»), weil eine gezeigte Stimme später geändert werden kann.
 - **Quittung:** Nach der Stimmabgabe erhält das Mitglied einen Quittungs-Code. Damit kann es nach dem Ende prüfen, dass seine Stimme mitgezählt wurde, ohne dass andere sehen, wie es gestimmt hat.
 
@@ -76,13 +78,13 @@ flowchart TD
     D --> T{"Typ"}
     T -- "1" --> A{"A über 50 %?"}
     A -- "ja" --> ANG["angenommen"]
-    A -- "nein" --> AB{"A + B gegen C"}
-    AB -- "A + B grösser" --> UEB["ueberarbeitung"]
-    AB -- "C grösser oder gleich" --> SQ["status_quo"]
+    A -- "nein" --> C{"C über 50 %?"}
+    C -- "ja" --> SQ["status_quo<br/>(Thema gesperrt)"]
+    C -- "nein" --> UEB["ueberarbeitung<br/>(neue Abstimmung<br/>aus den Begründungen)"]
     T -- "2" --> N{"Wie viele Proposals<br/>über 50 % Ja?"}
     N -- "keines" --> Z{"Zusatzfrage"}
-    Z -- "überarbeiten" --> UEB
-    Z -- "Status quo" --> SQ
+    Z -- "keine Änderung nötig<br/>über 50 %" --> SQ
+    Z -- "sonst" --> UEB
     N -- "eines" --> ANG
     N -- "mehrere" --> ST["Zweite Runde: Stichfrage<br/>zwischen den zwei stärksten"]
     ST --> ANG

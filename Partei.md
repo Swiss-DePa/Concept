@@ -18,7 +18,7 @@ Die Schweiz kennt mit Initiative und Referendum bereits viel direkte Demokratie.
 
 - **Mitreden ohne Ochsentour.** Jedes Mitglied kann jederzeit ein Anliegen einbringen und über jeden Vorschlag abstimmen, ohne Sitzungen und ohne Hierarchie.
 - **Fachwissen statt Parteibuch.** Über die Delegation pro Themenbereich bekommt Gewicht, wer sich in einem Thema auskennt und das Vertrauen der anderen geniesst, nicht wer am längsten dabei ist.
-- **Vorschläge statt Parolen.** Swiss DePa lehnt nicht einfach ab, sondern legt Alternativen vor. Die Abstimmungslogik sorgt dafür, dass auch ein Nein einen nächsten Schritt hat (Überarbeitung oder bewusste Sperrfrist).
+- **Vorschläge statt Parolen.** Swiss DePa lehnt nicht einfach ab, sondern legt Alternativen vor. Die Abstimmungslogik sorgt dafür, dass auch ein Nein einen nächsten Schritt hat (neue Fassung auf Grundlage der Begründungen oder bewusste Sperrfrist).
 - **Alles öffentlich.** Jede Regel, jede Abstimmung und jeder Franken sind nachvollziehbar. Wer wissen will, warum Swiss DePa eine Position vertritt, findet den ganzen Weg dorthin im Repository.
 
 ### Was Swiss DePa nicht ist
@@ -98,8 +98,8 @@ flowchart TD
     D -- "ja" --> E["Abstimmung in der Voting-App"]
     E --> F{"Ergebnis"}
     F -- "Ja (absolute Mehrheit)" --> G["Angenommen"]
-    F -- "Ja + Überarbeitung gewinnt" --> H["Überarbeitungsauftrag"] --> C
-    F -- "Status quo gewinnt" --> I["Thema gesperrt"]
+    F -- "keine absolute Mehrheit" --> H["Neue Fassung aus<br/>den Begründungen"] --> C
+    F -- "Keine Änderung nötig<br/>(absolute Mehrheit)" --> I["Thema gesperrt"]
     G --> J{"Art des Beschlusses"}
     J -- "intern" --> K["Merge: Regel gilt"]
     J -- "Position" --> L["Vernehmlassungsantwort,<br/>Medienmitteilung, Petition"]
