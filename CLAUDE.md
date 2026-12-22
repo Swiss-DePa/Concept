@@ -9,7 +9,7 @@ This file lives in the `Concept` repo but describes the whole Swiss DePa workspa
 The working directory holds separate git repositories (each its own clone with its own `origin`, no git repo at the parent level): five from the **Swiss DePa** (Swiss Decentralized Party) organisation, plus `DAOmanagement` and `IOTAstammtischSchweiz.github.io` from other accounts. The goal of the project is to run a Swiss political party as a DAO (Decentralized Autonomous Organization), with decisions taken by proposals and liquid-democracy voting instead of a Vorstand. A Verein is planned only as the legal shell (candidacies, initiatives, finances).
 
 Decisions already taken (do not reopen without being asked):
-- Voting logic: multi-option with Stichfrage as in `technical-system/Subnet Governance Network.md`, section 4.2.
+- Voting logic: multi-option with Stichfrage as in `technical-system/Subnet Governance Network.md`, section 4.2, adapted in `dao/verfassung/Verfassung.md` Art. 6: only an absolute majority decides. Typ 1: A «Ja» > 50 % → adopted; C «keine Änderung nötig» > 50 % → topic locked 6 months; otherwise (ties included) a new vote is formulated from the mandatory Begründungen of option B, without a limit on the number of new versions. The Subnet paper still has the older tie rule (counts as C).
 - Legal form: Verein as legal shell, DAO for internal decisions.
 - Soonaverse, the originally planned DAO platform, was shut down in 2024. Replacement: the DAO lives in the Git repo `Swiss-DePa/dao` (GitHub for the start, later a decentralised/self-hosted Git server), voting and member identity via an own voting app/service, and a KI-Sekretariat (AI agent without a vote) that works only through issues and PRs (`Concept/KI-Sekretariat.md`).
 
