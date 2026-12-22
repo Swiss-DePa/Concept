@@ -4,28 +4,30 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 
 **So wird entschieden:** In der Aufbauphase (Verfassung Art. 10) entscheiden die Leads nach dem Kollegialitätsprinzip. Pro Gruppe (A bis E) ein Pull Request mit Label `aufbauphase`, der die gewählten Werte in das jeweilige Dokument einsetzt. Mit der ersten Abstimmung über die Voting-App werden alle Werte zusammen mit der Verfassung bestätigt.
 
+**Stand:** Gruppen A und B sind entschieden und in der Verfassung eingesetzt ([dao#3](https://github.com/Swiss-DePa/dao/pull/3)); Art. 11 Abs. 2 (B6) bleibt bewusst offen. E1 (Grundwerte): [dao#4](https://github.com/Swiss-DePa/dao/pull/4). Die Tabellen A und B zeigen die Vorschläge, wie sie übernommen wurden.
+
 **Leitlinien für die Vorschläge:**
 - **Klein anfangen:** Schwellen wachsen mit der Mitgliederzahl (Prozent mit Mindestwert), damit sie bei 20 wie bei 2000 Mitgliedern funktionieren.
 - **Schweizer Vorbilder:** Fristen und Mehrheiten orientieren sich an Volksrechten und Vereinspraxis.
 - **Schutz vor Übernahme:** Wo eine kleine, organisierte Gruppe viel bewirken könnte, gilt ein höheres Mehr oder eine Mindestbeteiligung.
 
-## A. Abstimmen (Verfassung, vor dem ersten Testlauf)
+## A. Abstimmen (Verfassung) – entschieden
 
 | # | Was | Wo | Vorschlag | Begründung |
 |---|---|---|---|---|
 | A1 | Unterstützungsschwelle | Verfassung Art. 5 Abs. 2; Voting-App 3.3 | **1 % der Mitglieder, mindestens 3** | Filtert Einzelanliegen, ohne kleine Gruppen zu blockieren |
 | A2 | Frist für die Unterstützung | Art. 5 Abs. 2 | **30 Tage** | Lange genug für Gelegenheitsmitglieder; danach verfällt das Proposal |
-| A3 | Abstimmungsdauer | Art. 6 Abs. 3; Voting-App 3.4 | **14 Tage** | Zwei Wochenenden; üblich bei Urabstimmungen |
+| A3 | Abstimmungsdauer | Art. 6 Abs. 5; Voting-App 3.4 | **14 Tage** | Zwei Wochenenden; üblich bei Urabstimmungen |
 | A4 | Verkürzte Dauer bei fester Frist (Vernehmlassung, Parlamentsgeschäft) | Voting-App 3.4 | **5 Tage**, nur wenn eine externe Frist es verlangt und das KI-Sekretariat dies im Proposal begründet | Sonst verpasst Swiss DePa Fristen |
-| A5 | Dauer der zweiten Runde (Stichfrage, Typ 2) | Art. 6 Abs. 2 | **7 Tage** | Nur noch zwei Optionen, weniger Aufwand |
-| A6 | Neue Abstimmung nach Überarbeitungsauftrag | Art. 6 Abs. 1 | **innert 3 Monaten** | Hält das Thema lebendig, gibt Zeit für eine echte Überarbeitung |
-| A7 | Sperrfrist, wenn Status quo gewinnt | Art. 6 Abs. 1 | **6 Monate** | Beispielwert aus dem Subnet Governance Network 4.2 |
-| A8 | Vorzeitige Entsperrung | Art. 6 Abs. 1 | **doppelte Unterstützungsschwelle** (2 %, mindestens 6) | Wie eine «Initiative» gegen die Sperre |
-| A9 | Maximale Zahl erfolgloser Überarbeitungen | Art. 6 Abs. 1 | **2** | Danach Sperre nach A7 |
-| A10 | Gleichstand (A + B) gegen C zählt als C, mit Sperre | Art. 6 Abs. 1 (Annahme) | **bestätigen** | Bei Gleichstand bleibt es beim Bisherigen, wie bei Volksabstimmungen |
-| A11 | Typ 2 in zwei Runden statt einem Stimmzettel | Art. 6 Abs. 2 (Annahme) | **bestätigen** | Die DAO ist nicht an das Bundesrecht für amtliche Abstimmungen gebunden; zwei Runden sind klarer |
+| A5 | Dauer der zweiten Runde (Stichfrage, Typ 2) | Art. 6 Abs. 3 | **7 Tage** | Nur noch zwei Optionen, weniger Aufwand |
+| A6 | Neue Abstimmung, wenn keine Option die absolute Mehrheit erreicht | Art. 6 Abs. 2 | **innert 3 Monaten** | Hält das Thema lebendig, gibt Zeit für eine echte Überarbeitung |
+| A7 | Sperrfrist, wenn «keine Änderung nötig» die absolute Mehrheit erreicht | Art. 6 Abs. 2 | **6 Monate** | Beispielwert aus dem Subnet Governance Network 4.2 |
+| A8 | Vorzeitige Entsperrung | Art. 6 Abs. 2 | **doppelte Unterstützungsschwelle** (2 %, mindestens 6) | Wie eine «Initiative» gegen die Sperre |
+| A9 | Zahl neuer Fassungen ohne absolute Mehrheit | Art. 6 Abs. 2 | **unbegrenzt** (geändert mit dao#4, vorher 2) | Abgestimmt wird so lange, bis «Ja» oder «keine Änderung nötig» die absolute Mehrheit erreicht |
+| A10 | Absolute Mehrheit als Grundsatz; Begründung bei B Pflicht; ohne absolute Mehrheit neue Abstimmung auf Grundlage der Begründungen (ersetzt die Regel «Gleichstand zählt als C») | Art. 6 Abs. 1–2 | **geändert mit dao#4** | Weder ein klares Ja noch ein klares Nein: Die Gründe zeigen, wie die nächste Fassung aussehen muss |
+| A11 | Typ 2 in zwei Runden statt einem Stimmzettel | Art. 6 Abs. 3 (Annahme) | **bestätigen** | Die DAO ist nicht an das Bundesrecht für amtliche Abstimmungen gebunden; zwei Runden sind klarer |
 
-## B. Verfassung: Rechte, Schutz, Änderung
+## B. Verfassung: Rechte, Schutz, Änderung – entschieden
 
 | # | Was | Wo | Vorschlag | Begründung |
 |---|---|---|---|---|
@@ -69,7 +71,7 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 
 | # | Was | Wo | Vorschlag | Begründung |
 |---|---|---|---|---|
-| E1 | Grundwerte | Partei, «Grundwerte» | **Die fünf vorgeschlagenen Grundwerte in die Verfassung aufnehmen** (neuer Artikel) | Erste inhaltliche Weichenstellung |
+| E1 | Grundwerte | Partei, «Grundwerte» | **Die fünf vorgeschlagenen Grundwerte in die Verfassung aufnehmen** (Art. 2a, [dao#4](https://github.com/Swiss-DePa/dao/pull/4)) | Erste inhaltliche Weichenstellung |
 | E2 | Start-Variante | Partei, «Mögliche Roadmaps» | **Variante A: Wirkung zuerst** | Passt zu wenigen aktiven Leuten, braucht weder Verein noch Wahlerfolg |
 | E3 | Themenbereiche für die Delegation | Voting-App 3.2 | **Finanzen, Umwelt und Energie, Bildung, Digitales, Gesellschaft, Organisation** (Organisation = interne Regeln von Swiss DePa) | Wenige, breite Bereiche, damit Delegationen überschaubar bleiben |
 | E4 | Subnet Governance Network, Annahmen A1–A4, A6, A7 (Abschnitt 7.3) | technical-system | **bestätigen** | A1 entspricht A10 oben; die übrigen sind technische Arbeitsannahmen |
