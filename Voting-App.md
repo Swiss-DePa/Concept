@@ -1,6 +1,6 @@
 # Voting-App (Spezifikation, Entwurf)
 
-> **Status:** Entwurf v0.1. Werte und Entscheide, die noch offen sind, sind mit **[offen]** markiert.
+> **Status:** Entwurf v0.2. Die Werte sind mit Gruppe D der [offenen Werte](Offene-Werte.md) festgelegt. Was erst technisch abzuklären ist, ist mit **[abklären]** markiert.
 > Grundlage: [Verfassung der DAO](https://github.com/Swiss-DePa/dao/blob/main/verfassung/Verfassung.md) (Art. 4–7, 10), [Partei](Partei.md), [KI-Sekretariat](KI-Sekretariat.md) und [Subnet Governance Network](https://github.com/Swiss-DePa/technical-system/blob/main/Subnet%20Governance%20Network.md) (Abschnitte 4.2, 4.3, 7.1.24).
 
 Die Voting-App ist das Werkzeug, mit dem die Mitglieder von Swiss DePa abstimmen. Git kann Regeln, Proposals und Umsetzung abbilden, aber nicht abstimmen. Diese Lücke füllt die Voting-App: Sie stellt sicher, wer Mitglied ist, führt Abstimmungen nach Verfassung durch und legt das Ergebnis signiert im Repository ab.
@@ -33,26 +33,26 @@ Wer den Betrieb übernimmt, wird per Abstimmung bestimmt (Verfassung Art. 8 Abs.
 
 ### 3.1 Mitgliedschaft und Identität
 
-- **Nachweis mit der staatlichen e-ID** über die Vertrauensinfrastruktur des Bundes (Wallet-App). Die App fragt nur die nötigen Angaben ab: Volljährigkeit, Staatsangehörigkeit und ein Merkmal für die Einmaligkeit. Der Name wird nicht gespeichert.
-- **Einmaligkeit:** Aus einem eindeutigen e-ID-Attribut berechnet die App einen gesalzenen Hash (geheimer Schlüssel, «Pepper»), das **Mitglieds-Pseudonym**. Dieselbe Person ergibt immer dasselbe Pseudonym; aus dem Pseudonym lässt sich die Person nicht zurückrechnen. Welches Attribut sich eignet: **[offen]**, abhängig davon, was die e-ID bereitstellt.
-- **Stimmberechtigung:** Die e-ID belegt Alter und Staatsangehörigkeit, nicht den Eintrag im Stimmregister. «Stimmberechtigt in der Schweiz» wird darum angenähert durch «Schweizer Staatsangehörigkeit und volljährig». Ob Personen ohne Schweizer Staatsangehörigkeit Stimmrecht in der DAO haben: **[offen]** (Verfassung Art. 4).
-- **Ohne e-ID (Übergang):** Bis die e-ID verbreitet ist, Aufnahme auf Einladung: Zwei bestehende Mitglieder bestätigen eine neue Person (Bürgschaft). Solche Mitglieder werden markiert und müssen den e-ID-Nachweis innert **[offen]** nachholen.
+- **Nachweis mit der staatlichen e-ID** über die Vertrauensinfrastruktur des Bundes (Wallet-App). Die App fragt nur die nötigen Angaben ab: Volljährigkeit, Wohnsitz (soweit die e-ID ihn belegt) und ein Merkmal für die Einmaligkeit. Der Name wird nicht gespeichert.
+- **Einmaligkeit:** Aus einem eindeutigen e-ID-Attribut berechnet die App einen gesalzenen Hash (geheimer Schlüssel, «Pepper»), das **Mitglieds-Pseudonym**. Dieselbe Person ergibt immer dasselbe Pseudonym; aus dem Pseudonym lässt sich die Person nicht zurückrechnen. Welches Attribut sich eignet, wird **[abklären]**, sobald die e-ID verfügbar ist. Bedingung: dauerhaft, eindeutig und nicht öffentlich.
+- **Stimmberechtigung:** Stimmberechtigt in der DAO sind volljährige Mitglieder mit Wohnsitz in der Schweiz, unabhängig von der Staatsangehörigkeit (Verfassung Art. 4 Abs. 5). Die e-ID belegt das Alter. Wie der Wohnsitz nachgewiesen wird (Angabe in der e-ID, Wohnsitzbestätigung oder Selbstdeklaration), wird **[abklären]** zusammen mit dem e-ID-Merkmal.
+- **Ohne e-ID (Übergang):** Bis die e-ID verbreitet ist, Aufnahme auf Einladung: Zwei bestehende Mitglieder bestätigen eine neue Person (Bürgschaft). Solche Mitglieder werden markiert und müssen den e-ID-Nachweis innert 12 Monaten nach Start von Stufe 2 nachholen.
 - **Austritt:** jederzeit; das Pseudonym bleibt gesperrt, damit niemand austritt und doppelt wieder eintritt.
 
 ### 3.2 Themenbereiche und Delegation
 
 - Die Themenbereiche legt die DAO fest (z. B. Finanzen, Umwelt, Bildung, Digitales, Organisation). Jedes Proposal gehört zu genau einem Themenbereich; das KI-Sekretariat schlägt ihn vor, das einreichende Mitglied bestätigt.
 - Ein Mitglied kann pro Themenbereich an ein anderes Mitglied delegieren, das die Delegation angenommen hat.
-- **Weitergabe:** Delegierte können weiterdelegieren (transitiv). Die App verhindert Kreise; die Kette ist auf **[offen: 5]** Stufen begrenzt.
+- **Weitergabe:** Delegierte können weiterdelegieren (transitiv). Die App verhindert Kreise; die Kette ist auf 5 Stufen begrenzt.
 - **Vorrang der eigenen Stimme:** Wer selbst abstimmt, überschreibt die Delegation für diese Abstimmung.
 - **Widerruf:** jederzeit, wirkt sofort auf laufende Abstimmungen, solange das Mitglied noch nicht selbst gestimmt hat.
-- **Obergrenze:** Eine delegierte Person vertritt höchstens **[offen: z. B. 5 %]** aller Stimmen; darüber hinaus fallen Stimmen an die delegierende Person zurück (Schutz vor «Superdelegierten», Erfahrung der Piratenpartei).
+- **Obergrenze:** Eine delegierte Person vertritt höchstens 5 % der Stimmberechtigten, mindestens aber 10 Stimmen; darüber hinaus fallen Stimmen an die delegierende Person zurück (Schutz vor «Superdelegierten», Erfahrung der Piratenpartei).
 - **Öffentlichkeit:** Wie Delegierte abstimmen und wie viele Stimmen sie vertreten, ist öffentlich. Wer an wen delegiert, ist geheim.
 
 ### 3.3 Proposals und Unterstützung
 
 - Ein Proposal ist ein Pull Request im Repository [Swiss-DePa/dao](https://github.com/Swiss-DePa/dao). Die App liest neue Pull Requests über eine GitHub-App (Webhook) ein; Mitglieder brauchen kein GitHub-Konto.
-- **Unterstützung:** Mitglieder können ein Proposal unterstützen. Erreicht es innert **[offen: Frist]** **[offen: Anzahl]** Unterstützungen (Verfassung Art. 5), startet die Abstimmung. Für Proposals des KI-Sekretariats gilt dieselbe Schwelle.
+- **Unterstützung:** Mitglieder können ein Proposal unterstützen. Erreicht es innert 30 Tagen die Unterstützung von 1 % der Mitglieder, mindestens 3 (Verfassung Art. 5 Abs. 2), startet die Abstimmung. Für Proposals des KI-Sekretariats gilt dieselbe Schwelle.
 - **Typ wählen:** Betreffen mehrere offene Proposals dasselbe Thema, kann das KI-Sekretariat sie zu einer Typ-2-Abstimmung bündeln. Das braucht die Zustimmung der Einreichenden.
 - Die App zeigt den Text der Änderung (Diff), die Diskussion (Link) und eine kurze, neutrale Zusammenfassung des KI-Sekretariats.
 
@@ -153,25 +153,25 @@ flowchart LR
     P["Prüfende"] -- "Ergebnisse, Quittungen, Code" --> GH
 ```
 
-- **Offener Quellcode** im Repository `Swiss-DePa/voting-app` **[offen: anlegen]**, damit alle prüfen können, was die App tut.
+- **Offener Quellcode** im Repository `Swiss-DePa/voting-app` (wird angelegt, sobald jemand mit Stufe 1 beginnt), damit alle prüfen können, was die App tut.
 - **Hosting in der Schweiz**, Daten nach Schweizer Datenschutzgesetz (DSG).
-- **Technik:** **[offen]**. Vorschlag: eine verbreitete, gut prüfbare Web-Technik, keine Blockchain für den ersten Betrieb. Die Ziele aus dem Subnet Governance Network (dezentral, ZK) folgen in Stufe 3.
+- **Technik:** entscheiden die Entwickelnden. Vorher wird geprüft, ob eine bestehende Open-Source-Lösung passt. Richtschnur: eine verbreitete, gut prüfbare Web-Technik, keine Blockchain für den ersten Betrieb. Die Ziele aus dem Subnet Governance Network (dezentral, ZK) folgen in Stufe 3.
 
 ## 6. Stimmgeheimnis und Sicherheit
 
 | Bedrohung | Schutz |
 |---|---|
 | Doppelte Mitgliedschaft | e-ID-Pseudonym, gesperrte Pseudonyme nach Austritt |
-| Betrieb sieht Stimmen | Stimmen verschlüsselt gespeichert; Schlüssel zum Entschlüsseln erst nach dem Ende und geteilt auf mehrere Personen (z. B. 3 von 5) **[offen]**; in Stufe 3 ZK-Beweise |
+| Betrieb sieht Stimmen | Stimmen verschlüsselt gespeichert; Schlüssel zum Entschlüsseln erst nach dem Ende und geteilt auf 5 Personen, von denen 3 zum Entschlüsseln nötig sind; sie werden per Abstimmung gewählt und sind nicht alle im Vorstand; in Stufe 3 ZK-Beweise |
 | Betrieb fälscht Ergebnis | Quittungen, veröffentlichte Auszählungsdaten, offener Code, Nachrechnen durch Prüfende |
 | Stimmenkauf, Druck | Stimme bis zum Ende änderbar, Quittung zeigt nicht die Wahl |
 | Übernahme durch eine Gruppe | Unterschriftenschwelle, Obergrenze für Delegierte, Grundwert «Rechtsstaat und Grundrechte» |
 | Gestohlener Signaturschlüssel | Hardware-Schutz, Schlüsselwechsel per Proposal, Not-Aus |
 | Ausfall | Abstimmung verlängert sich um die Ausfallzeit; Daten täglich gesichert |
 
-**Not-Aus:** Wer den Not-Aus auslösen darf (Verfassung Art. 8 Abs. 4, **[offen]**), kann laufende Abstimmungen anhalten. Angehaltene Abstimmungen werden wiederholt, nicht fortgesetzt.
+**Not-Aus:** Den Not-Aus auslösen darf jedes Vorstandsmitglied allein oder 1 % der Mitglieder, mindestens 3 (Verfassung Art. 8 Abs. 4). Er hält laufende Abstimmungen an. Angehaltene Abstimmungen werden wiederholt, nicht fortgesetzt.
 
-**Daten, die die App speichert:** Pseudonym, Mitglied seit, Art des Nachweises (e-ID/Bürgschaft), Delegationen, verschlüsselte Stimmen, Quittungs-Codes. **Nicht** gespeichert: Name, Adresse, e-ID-Daten im Klartext, IP-Adressen über **[offen: 7]** Tage hinaus.
+**Daten, die die App speichert:** Pseudonym, Mitglied seit, Art des Nachweises (e-ID/Bürgschaft), Delegationen, verschlüsselte Stimmen, Quittungs-Codes. **Nicht** gespeichert: Name, Adresse, e-ID-Daten im Klartext, IP-Adressen über 7 Tage hinaus.
 
 ## 7. Ausbaustufen
 
@@ -193,10 +193,8 @@ timeline
 ## 8. Offene Fragen
 
 - Welches e-ID-Attribut taugt für die Einmaligkeit, ohne die Person identifizierbar zu machen?
-- Stimmrecht für Mitglieder ohne Schweizer Staatsangehörigkeit (Verfassung Art. 4)?
-- Unterschriftenschwelle, Fristen, Abstimmungsdauer (Verfassung Art. 5 und 6)?
-- Obergrenze für Delegierte und maximale Delegationskette?
-- Wer hält die Teile des Entschlüsselungsschlüssels, und wer den Signaturschlüssel?
+- Wie weist ein Mitglied den Wohnsitz in der Schweiz nach, wenn die e-ID ihn nicht belegt?
+- Wer hält den Signaturschlüssel? (Die Teile des Entschlüsselungsschlüssels halten 5 per Abstimmung gewählte Personen.)
 - Wer baut die App (Freiwillige, Auftrag, bestehende Open-Source-Lösung anpassen)? Vor dem Bau prüfen, ob sich eine bestehende Lösung für Liquid Democracy eignet.
 - Wer bezahlt Hosting und Sicherheitsprüfung?
 
