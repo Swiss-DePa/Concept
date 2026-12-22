@@ -41,7 +41,7 @@ Wer den Betrieb übernimmt, wird per Abstimmung bestimmt (Verfassung Art. 8 Abs.
 
 ### 3.2 Themenbereiche und Delegation
 
-- Die Themenbereiche legt die DAO fest (z. B. Finanzen, Umwelt, Bildung, Digitales, Organisation). Jedes Proposal gehört zu genau einem Themenbereich; das KI-Sekretariat schlägt ihn vor, das einreichende Mitglied bestätigt.
+- Themenbereiche zum Start: **Finanzen, Umwelt und Energie, Bildung, Digitales, Gesellschaft, Organisation** (Organisation = interne Regeln von Swiss DePa). Weitere Bereiche beschliesst die DAO per Proposal. Jedes Proposal gehört zu genau einem Themenbereich; das KI-Sekretariat schlägt ihn vor, das einreichende Mitglied bestätigt.
 - Ein Mitglied kann pro Themenbereich an ein anderes Mitglied delegieren, das die Delegation angenommen hat.
 - **Weitergabe:** Delegierte können weiterdelegieren (transitiv). Die App verhindert Kreise; die Kette ist auf 5 Stufen begrenzt.
 - **Vorrang der eigenen Stimme:** Wer selbst abstimmt, überschreibt die Delegation für diese Abstimmung.

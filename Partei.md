@@ -207,7 +207,7 @@ flowchart LR
 | Risiko | wirkt lange unsichtbar | lokal begrenzt | hoher Aufwand, Scheitern sichtbar | Gewählte springen ab |
 | Passt zu | wenig Leute, viel Zeit | lokal verankerte Gruppe | starkes Einzelthema | gute Kontakte in die Politik |
 
-### Variante A: Wirkung zuerst (empfohlen)
+### Variante A: Wirkung zuerst (gewählt)
 
 Swiss DePa zeigt ihren Nutzen, bevor sie kandidiert: mit gemeinsam erarbeiteten Antworten auf Vernehmlassungen und Vorschlägen an bestehende Parlamentsmitglieder. Dafür braucht es weder Verein noch Wahlerfolg.
 
@@ -277,6 +277,8 @@ timeline
 
 ### Welche Variante passt?
 
+Swiss DePa startet mit **Variante A** (Entscheid Dezember 2026, [offene Werte](Offene-Werte.md) E2). Die Entscheidungshilfe bleibt für spätere Wechsel, z. B. zu B, sobald eine Gruppe in einer Gemeinde verankert ist.
+
 ```mermaid
 flowchart TD
     A{"Wie viele aktive<br/>Leute gibt es?"} -- "unter 10" --> B{"Gute Kontakte<br/>in die Politik?"}
@@ -318,6 +320,5 @@ Die Varianten schliessen sich nicht aus: A lässt sich jederzeit mit B (sobald e
 
 - Wie lange darf eine DAO-Abstimmung zu einem Parlamentsgeschäft dauern, damit das Ergebnis rechtzeitig vorliegt?
 - Welche Vereinshaftpflichtversicherung deckt den Vorstand ab, sobald der Verein Geld verwaltet?
-- Welche Variante wählt Swiss DePa zum Start?
 
 Siehe auch: [Concept](README.md) · [Voting-App](Voting-App.md) · [Roadmap](Roadmap.md) · [KI-Sekretariat](KI-Sekretariat.md) · [Kategorien](Kategorien.md)

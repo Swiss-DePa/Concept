@@ -4,7 +4,7 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 
 **So wird entschieden:** In der Aufbauphase (Verfassung Art. 10) entscheiden die Leads nach dem Kollegialitätsprinzip. Pro Gruppe (A bis E) ein Pull Request mit Label `aufbauphase`, der die gewählten Werte in das jeweilige Dokument einsetzt. Mit der ersten Abstimmung über die Voting-App werden alle Werte zusammen mit der Verfassung bestätigt.
 
-**Stand:** Gruppen A und B sind entschieden und in der Verfassung eingesetzt ([dao#3](https://github.com/Swiss-DePa/dao/pull/3)); Art. 11 Abs. 2 (B6) bleibt bewusst offen. E1 (Grundwerte): [dao#4](https://github.com/Swiss-DePa/dao/pull/4). Gruppe C ist in den [Statuten-Entwurf](Statuten-Entwurf.md) und in [Partei](Partei.md) eingesetzt; Sitz (C1) und Datum/Ort (C11) werden an der Gründung eingetragen, C10 (Versicherung) wird geprüft, sobald der Verein Geld verwaltet. Gruppe D ist in die [Voting-App](Voting-App.md) eingesetzt; D1 (e-ID-Merkmal, dazu der Nachweis des Wohnsitzes) wird technisch abgeklärt, sobald die e-ID verfügbar ist. Die Tabellen A bis D zeigen die Vorschläge, wie sie übernommen wurden.
+**Stand:** Gruppen A und B sind entschieden und in der Verfassung eingesetzt ([dao#3](https://github.com/Swiss-DePa/dao/pull/3)); Art. 11 Abs. 2 (B6) bleibt bewusst offen. E1 (Grundwerte): [dao#4](https://github.com/Swiss-DePa/dao/pull/4). Gruppe C ist in den [Statuten-Entwurf](Statuten-Entwurf.md) und in [Partei](Partei.md) eingesetzt; Sitz (C1) und Datum/Ort (C11) werden an der Gründung eingetragen, C10 (Versicherung) wird geprüft, sobald der Verein Geld verwaltet. Gruppe D ist in die [Voting-App](Voting-App.md) eingesetzt; D1 (e-ID-Merkmal, dazu der Nachweis des Wohnsitzes) wird technisch abgeklärt, sobald die e-ID verfügbar ist. Gruppe E: Variante A als Start (E2, Partei), Themenbereiche in der Voting-App (E3), Subnet Governance Network v0.8 ([technical-system#3](https://github.com/Swiss-DePa/technical-system/pull/3), E4 und E5). Damit sind alle Gruppen entschieden; offen bleiben nur Verfassung Art. 11 Abs. 2 (B6), Sitz, Datum und Ort der Gründung (C1, C11), die Versicherung (C10) und die technischen Abklärungen zur e-ID (D1). Die Tabellen zeigen die Vorschläge, wie sie übernommen wurden.
 
 **Leitlinien für die Vorschläge:**
 - **Klein anfangen:** Schwellen wachsen mit der Mitgliederzahl (Prozent mit Mindestwert), damit sie bei 20 wie bei 2000 Mitgliedern funktionieren.
@@ -67,15 +67,15 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 | D7 | Repository `Swiss-DePa/voting-app` | Voting-App 5 | **anlegen, sobald jemand mit Stufe 1 beginnt** | Kein leeres Repository auf Vorrat |
 | D8 | Technik | Voting-App 5 | **Entscheiden die Entwickelnden**, vorher prüfen, ob eine bestehende Open-Source-Lösung passt | Wer baut, soll die Werkzeuge wählen |
 
-## E. Weitere Entscheide
+## E. Weitere Entscheide – entschieden
 
 | # | Was | Wo | Vorschlag | Begründung |
 |---|---|---|---|---|
 | E1 | Grundwerte | Partei, «Grundwerte» | **Die fünf vorgeschlagenen Grundwerte in die Verfassung aufnehmen** (Art. 2a, [dao#4](https://github.com/Swiss-DePa/dao/pull/4)) | Erste inhaltliche Weichenstellung |
 | E2 | Start-Variante | Partei, «Mögliche Roadmaps» | **Variante A: Wirkung zuerst** | Passt zu wenigen aktiven Leuten, braucht weder Verein noch Wahlerfolg |
 | E3 | Themenbereiche für die Delegation | Voting-App 3.2 | **Finanzen, Umwelt und Energie, Bildung, Digitales, Gesellschaft, Organisation** (Organisation = interne Regeln von Swiss DePa) | Wenige, breite Bereiche, damit Delegationen überschaubar bleiben |
-| E4 | Subnet Governance Network, Annahmen A1–A4, A6, A7 (Abschnitt 7.3) | technical-system | **bestätigen** | A1 entspricht A10 oben; die übrigen sind technische Arbeitsannahmen |
-| E5 | Subnet Governance Network, Annahme A5 (Autor) | technical-system, Kopf | **Echten Namen oder «Swiss DePa» festlegen** | Nur die Autorin oder der Autor kann das entscheiden |
+| E4 | Subnet Governance Network, Annahmen A1–A4, A6, A7 (Abschnitt 7.3) | technical-system | **bestätigen**; A1 an die absolute Mehrheit angepasst (wie A10 oben) | Die übrigen sind technische Arbeitsannahmen |
+| E5 | Subnet Governance Network, Annahme A5 (Autor) | technical-system, Kopf | **«Swiss DePa»** | Vom Autor festgelegt |
 
 ## Überblick
 
