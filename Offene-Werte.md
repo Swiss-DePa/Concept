@@ -23,7 +23,7 @@ Diese Liste sammelt alle Stellen, die in [Verfassung](https://github.com/Swiss-D
 | A6 | Neue Abstimmung, wenn keine Option die absolute Mehrheit erreicht | Art. 6 Abs. 2 | **innert 3 Monaten** | Hält das Thema lebendig, gibt Zeit für eine echte Überarbeitung |
 | A7 | Sperrfrist, wenn «keine Änderung nötig» die absolute Mehrheit erreicht | Art. 6 Abs. 2 | **6 Monate** | Beispielwert aus dem Subnet Governance Network 4.2 |
 | A8 | Vorzeitige Entsperrung | Art. 6 Abs. 2 | **doppelte Unterstützungsschwelle** (2 %, mindestens 6) | Wie eine «Initiative» gegen die Sperre |
-| A9 | Maximale Zahl neuer Fassungen ohne absolute Mehrheit | Art. 6 Abs. 2 | **2** | Danach Sperre nach A7 |
+| A9 | Zahl neuer Fassungen ohne absolute Mehrheit | Art. 6 Abs. 2 | **unbegrenzt** (geändert mit dao#4, vorher 2) | Abgestimmt wird so lange, bis «Ja» oder «keine Änderung nötig» die absolute Mehrheit erreicht |
 | A10 | Absolute Mehrheit als Grundsatz; Begründung bei B Pflicht; ohne absolute Mehrheit neue Abstimmung auf Grundlage der Begründungen (ersetzt die Regel «Gleichstand zählt als C») | Art. 6 Abs. 1–2 | **geändert mit dao#4** | Weder ein klares Ja noch ein klares Nein: Die Gründe zeigen, wie die nächste Fassung aussehen muss |
 | A11 | Typ 2 in zwei Runden statt einem Stimmzettel | Art. 6 Abs. 3 (Annahme) | **bestätigen** | Die DAO ist nicht an das Bundesrecht für amtliche Abstimmungen gebunden; zwei Runden sind klarer |
 
